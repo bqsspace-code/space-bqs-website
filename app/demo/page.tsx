@@ -16,11 +16,11 @@ export default function Page() {
         href="/demo"
         crumb="Demo"
         eyebrow="Video walkthrough"
-        title="Watch a survey happen on deck."
+        title="Watch a Survey Happen on Deck."
         description="See how surveyors capture tank soundings offline on deck and compute temperature-corrected quantities. For a tailored one-to-one team pilot, request a demo."
         primaryAction={{ href: "/request-demo", label: "Request a demo" }}
         secondaryAction={{ href: "/mobile-app", label: "About the mobile app" }}
-        visual={<HeroFacts title="In this walkthrough" rows={[
+        visual={<HeroFacts title="In This Walkthrough" rows={[
           { label: "Format", value: "Video" },
           { label: "Product", value: "Mobile deck tool" },
           { label: "Shows", value: "Capture and calculation" },

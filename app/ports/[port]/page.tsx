@@ -67,26 +67,26 @@ export default async function PortHubPage({
         crumb={p.name}
         parent={{ href: "/ports", label: "Ports" }}
         eyebrow={`${p.city}, ${p.country} \u00b7 ${p.region}`}
-        title={`Bunker survey guide: ${p.name}`}
+        title={`Bunker Survey Guide: ${p.name}`}
         description="General reference for teams researching bunker quantity survey work in this port area. Port requirements, standards editions and available services can change; confirm them with the relevant authorities and your survey stakeholders."
         primaryAction={{ href: "/request-demo", label: "Discuss product scope" }}
         secondaryAction={{ href: "/how-we-measure", label: "How we measure" }}
-        visual={<HeroArt kind="tank" title="Port guide" caption="Context, standards, questions." />}
+        visual={<HeroArt kind="tank" title="Port Guide" caption="Context, standards, questions." />}
       />
 
-      <Chapter index="01" eyebrow="In short" title={`Planning a survey in ${p.name}.`}>
+      <Chapter index="01" eyebrow="In short" title={`Planning a Survey In ${p.name}.`}>
         <Notice label="Planning">Confirm the current port authority instructions, applicable measurement standards and editions, the agreed survey scope, and how the parties will retain and review records. Space BQS provides software for mobile capture and web review and report workflows; it does not provide survey attendance or determine regulatory compliance.</Notice>
       </Chapter>
 
-      <Chapter index="02" eyebrow="Before a survey" title="Verify the requirements for this operation." tone="white">
+      <Chapter index="02" eyebrow="Before a survey" title="Verify the Requirements for This Operation." tone="white">
         <Tiles cols={3}>
-          <Tile art="shield" tag="Authority" title="Confirm local instructions">Check the current port authority and applicable national requirements directly. This guide is not an official port notice or compliance determination.</Tile>
-          <Tile art="gauge" tag="Scope" title="Agree the measurement scope">Confirm the method, inputs, responsible parties, record format and applicable contractual procedure before work begins.</Tile>
-          <Tile art="doc" tag="Software" title="Check product fit" href="/how-we-measure" cta="Read the method">Review the current product scope and calculation method with the team. The software does not provide attendance, legal advice or a compliance approval.</Tile>
+          <Tile art="shield" tag="Authority" title="Confirm Local Instructions">Check the current port authority and applicable national requirements directly. This guide is not an official port notice or compliance determination.</Tile>
+          <Tile art="gauge" tag="Scope" title="Agree the Measurement Scope">Confirm the method, inputs, responsible parties, record format and applicable contractual procedure before work begins.</Tile>
+          <Tile art="doc" tag="Software" title="Check Product Fit" href="/how-we-measure" cta="Read the method">Review the current product scope and calculation method with the team. The software does not provide attendance, legal advice or a compliance approval.</Tile>
         </Tiles>
       </Chapter>
 
-      <Chapter index="03" eyebrow="Checklist" title="Questions to settle before you attend." tone="mist">
+      <Chapter index="03" eyebrow="Checklist" title="Questions to Settle Before You Attend." tone="mist">
         <Checklist items={[
           `Which authority instructions currently apply in ${p.name}?`,
           "Which measurement standard and edition governs this operation?",
@@ -95,7 +95,7 @@ export default async function PortHubPage({
         ]} />
       </Chapter>
 
-      <Chapter index="04" eyebrow="More guides" title="Other port guides." tone="white" lede="Verify current requirements independently with the relevant authorities and survey stakeholders.">
+      <Chapter index="04" eyebrow="More guides" title="Other Port Guides." tone="white" lede="Verify current requirements independently with the relevant authorities and survey stakeholders.">
         <Tiles cols={3}>
           {otherPorts.map((other) => (
             <Tile key={other.slug} art="tank" tag={other.country} title={other.name} href={`/ports/${other.slug}`} cta="View guide">

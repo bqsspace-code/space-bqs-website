@@ -20,7 +20,7 @@ export const metadata: Metadata = routeMetadata("/security-audit", {
 const stages = [
   {
     step: "01 / On deck",
-    title: "Capture offline",
+    title: "Capture Offline",
     text: "The surveyor records vessel and tank readings on the mobile app. When connectivity returns, the field record can sync to the web platform.",
     href: "/mobile-app",
     link: "Explore mobile capture",
@@ -28,7 +28,7 @@ const stages = [
   },
   {
     step: "02 / In the office",
-    title: "Review before finalisation",
+    title: "Review Before Finalisation",
     text: "The surveyor submits the field record. An authorised supervisor or administrator reviews and completes it on the web. The register distinguishes draft, submitted and finalised records.",
     href: "/features/survey-register-dashboard",
     link: "See the survey register",
@@ -36,7 +36,7 @@ const stages = [
   },
   {
     step: "03 / At handover",
-    title: "Inspect the report",
+    title: "Inspect the Report",
     text: "The certificate presents the survey total; the workbook shows supporting figures. Use the unsigned sample to inspect the layout and follow a difference back to its inputs.",
     href: "/sample-report",
     link: "Open the illustrative report",
@@ -302,11 +302,11 @@ export default function Page() {
         </div>
       </div>
 
-      <Chapter index="04" eyebrow="Keep exploring" title="Related evaluation pages." tone="white" lede="Security questions rarely stand alone. These pages cover the neighbouring ones.">
+      <Chapter index="04" eyebrow="Keep exploring" title="Related Evaluation Pages." tone="white" lede="Security questions rarely stand alone. These pages cover the neighbouring ones.">
         <Tiles cols={3}>
-          <Tile art="stack" tag="Hosting" title="Deployment requirements" href="/services/deployment" cta="Deployment">Public, private or on-premises, scoped around your infrastructure.</Tile>
+          <Tile art="stack" tag="Hosting" title="Deployment Requirements" href="/services/deployment" cta="Deployment">Public, private or on-premises, scoped around your infrastructure.</Tile>
           <Tile art="nodes" tag="Access" title="Integrations and API" href="/integrations-api" cta="Integrations">Webhooks, keys and MCP tools, issued per organisation.</Tile>
-          <Tile art="doc" tag="Process" title="How to evaluate" href="/evaluate" cta="Evaluation guide">Questions to put to any vendor, including us.</Tile>
+          <Tile art="doc" tag="Process" title="How to Evaluate" href="/evaluate" cta="Evaluation guide">Questions to put to any vendor, including us.</Tile>
         </Tiles>
       </Chapter>
     </div>

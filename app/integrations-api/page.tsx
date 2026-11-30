@@ -26,7 +26,7 @@ export default function Page() {
         title="Integrations & API."
         description="For teams with developers or agents. Keys are per organisation — contact us."
         primaryAction={{ href: "/contact", label: "Discuss an integration" }}
-        visual={<HeroFacts title="Ways to connect" rows={[
+        visual={<HeroFacts title="Ways to Connect" rows={[
           { label: "Push", value: "Finalisation webhooks" },
           { label: "Pull", value: "x-api-key REST" },
           { label: "Agents", value: "MCP tools" },
@@ -34,7 +34,7 @@ export default function Page() {
         ]} />}
       />
 
-      <Chapter index="01" eyebrow="Map" title="If you want X, use Y." lede="Pick the outcome. The right surface follows.">
+      <Chapter index="01" eyebrow="Map" title="If You Want X, Use Y." lede="Pick the outcome. The right surface follows.">
         <Ledger items={ROWS.map((r) => ({ tag: r.use, title: r.want, body: r.get }))} />
         <p className="mt-6 font-mono text-[11px] uppercase tracking-[.14em] text-[#52657c]">Access is scoped to your organisation.</p>
       </Chapter>

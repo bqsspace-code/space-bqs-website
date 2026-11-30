@@ -9,14 +9,14 @@ export const metadata: Metadata = routeMetadata("/faq", {
     "Straight answers about Space BQS bunker quantity survey software: what it does and does not do, how it calculates, how the mobile app works, reports, deployment and licensing.",
 });
 
-const link = "font-semibold text-[#032aac] underline decoration-[#9bcbd7] underline-offset-4";
+const link = "font-semibold k-ac underline decoration-[#9bcbd7] underline-offset-4";
 
 type Item = { q: string; a: string; more?: { href: string; label: string } };
 const GROUPS: { id: string; eyebrow: string; title: string; tone: "light" | "white" | "mist"; items: Item[] }[] = [
   {
     id: "scope",
     eyebrow: "Scope",
-    title: "What it is, and is not.",
+    title: "What It Is, and Is Not.",
     tone: "light",
     items: [
       { q: "What is Space BQS?", a: "Software for bunker quantity survey teams: a mobile app for capture on deck and a web platform for office review, finalisation and reports.", more: { href: "/about", label: "About Space BQS" } },
@@ -28,7 +28,7 @@ const GROUPS: { id: string; eyebrow: string; title: string; tone: "light" | "whi
   {
     id: "calculation",
     eyebrow: "Calculation",
-    title: "How the numbers are produced.",
+    title: "How the Numbers Are Produced.",
     tone: "white",
     items: [
       { q: "How is a quantity calculated?", a: "From the tank reading, less water, with a temperature volume correction, then converted to mass in metric tonnes.", more: { href: "/how-we-measure", label: "How we measure" } },
@@ -40,7 +40,7 @@ const GROUPS: { id: string; eyebrow: string; title: string; tone: "light" | "whi
   {
     id: "mobile",
     eyebrow: "Mobile app",
-    title: "On deck.",
+    title: "On Deck.",
     tone: "mist",
     items: [
       { q: "Does the app work offline?", a: "Yes. You can capture readings and calculate locally, then synchronise when connectivity returns.", more: { href: "/mobile-app", label: "Mobile app" } },
@@ -52,7 +52,7 @@ const GROUPS: { id: string; eyebrow: string; title: string; tone: "light" | "whi
   {
     id: "reports",
     eyebrow: "Review and reports",
-    title: "In the office.",
+    title: "In the Office.",
     tone: "white",
     items: [
       { q: "Who can finalise a record?", a: "An authorised supervisor or firm administrator completes the record on the web platform. Product roles are Surveyor, Supervisor and Org Admin.", more: { href: "/platform", label: "Platform" } },
@@ -64,7 +64,7 @@ const GROUPS: { id: string; eyebrow: string; title: string; tone: "light" | "whi
   {
     id: "commercial",
     eyebrow: "Commercial and deployment",
-    title: "Getting started.",
+    title: "Getting Started.",
     tone: "mist",
     items: [
       { q: "Does Space BQS publish prices?", a: "No fixed prices are listed. Licensing is scoped around your team and workflows.", more: { href: "/pricing", label: "Pricing" } },
@@ -93,18 +93,18 @@ export default function Page() {
         href="/faq"
         crumb="FAQ"
         eyebrow="Questions, answered"
-        title="Straight answers."
+        title="Straight Answers."
         description="What Space BQS does and does not do, how it calculates, how the app and reports work, and how to get started. Each answer points to the page with the detail."
         primaryAction={{ href: "/request-demo", label: "Ask us something else" }}
         secondaryAction={{ href: "/evaluate", label: "How to evaluate" }}
-        visual={<HeroArt kind="nodes" title="Straight answers" caption="Scope, calculation, mobile, reports and licensing." />}
+        visual={<HeroArt kind="nodes" title="Straight Answers" caption="Scope, calculation, mobile, reports and licensing." />}
       />
 
       <nav aria-label="FAQ topics" className="sticky top-16 z-30 border-b border-[#d3e4ee] bg-white/70 backdrop-blur-xl">
         <ul className="mx-auto flex max-w-7xl gap-2 overflow-x-auto px-5 py-3 sm:px-8 lg:px-10">
           {GROUPS.map((g) => (
             <li key={g.id} className="shrink-0">
-              <a href={`#${g.id}`} className="inline-flex min-h-10 items-center rounded-full border border-[#b9d3e8] bg-white/70 px-4 text-sm font-semibold text-[#032aac] transition hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#032aac]">{g.eyebrow}</a>
+              <a href={`#${g.id}`} className="inline-flex min-h-10 items-center rounded-full border border-[#b9d3e8] bg-white/70 px-4 text-sm font-semibold k-ac transition hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#032aac]">{g.eyebrow}</a>
             </li>
           ))}
         </ul>
@@ -117,7 +117,7 @@ export default function Page() {
               <details key={item.q} className="group glass-card rounded-[1.3rem] open:shadow-[0_28px_60px_-34px_rgba(19,68,111,.5)]">
                 <summary className="flex min-h-16 cursor-pointer list-none items-center justify-between gap-4 rounded-[1.3rem] px-5 py-4 font-display text-lg font-semibold text-[#031038] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#032aac] sm:px-7 [&::-webkit-details-marker]:hidden">
                   {item.q}
-                  <span aria-hidden="true" className="grid size-8 shrink-0 place-items-center rounded-full border border-[#b9d3e8] text-[#032aac] transition group-open:rotate-45">
+                  <span aria-hidden="true" className="grid size-8 shrink-0 place-items-center rounded-full border border-[#b9d3e8] k-ac transition group-open:rotate-45">
                     <svg width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth="1.6"><path d="M6 1v10M1 6h10" /></svg>
                   </span>
                 </summary>

@@ -43,23 +43,23 @@ export default async function MarketPage({ params }: { params: Promise<{ country
         secondaryAction={{ href: "/sample-report", label: "View sample report" }}
       />
       <div className="bg-[#f7fbfd] px-5 pt-8 sm:px-8 lg:px-10">
-        <div className="mx-auto max-w-7xl"><Link href={`/request-demo?country=${encodeURIComponent(market.country)}&intent=pilot#pilot`} className="text-sm font-semibold text-[#032aac] underline underline-offset-4">Ask about a pilot for your {market.country} team</Link></div>
+        <div className="mx-auto max-w-7xl"><Link href={`/request-demo?country=${encodeURIComponent(market.country)}&intent=pilot#pilot`} className="text-sm font-semibold k-ac underline underline-offset-4">Ask about a pilot for your {market.country} team</Link></div>
       </div>
 
-      <Chapter index="01" eyebrow="Local terminology" title={`How bunkering is described in ${market.country}.`}>
+      <Chapter index="01" eyebrow="Local terminology" title={`How Bunkering Is Described In ${market.country}.`}>
         <div className="space-y-5">
           <Notice label="Terminology">{market.terminology}</Notice>
           <p className="max-w-2xl text-[15px] leading-7 text-[#52657c]">Space BQS is software for bunker quantity survey teams. Local survey firms perform attendance and measurements; the software supports their mobile capture, web review and report workflow.</p>
         </div>
       </Chapter>
 
-      <Chapter index="02" eyebrow="Port context" title={`Ports and operating context in ${market.country}.`} tone="white">
+      <Chapter index="02" eyebrow="Port context" title={`Ports and Operating Context In ${market.country}.`} tone="white">
         <div className="space-y-6">
           <div className="grid gap-5 md:grid-cols-2">
             {market.context.map((paragraph) => <p key={paragraph} className="text-[15px] leading-7 text-[#405a75]">{paragraph}</p>)}
           </div>
           <div className="glass-card rounded-[1.4rem] p-6">
-            <p className="font-mono text-[10px] font-semibold uppercase tracking-[.2em] text-[#176a8e]">Ports referenced in these notes</p>
+            <p className="font-mono text-[10px] font-semibold uppercase tracking-[.2em] k-ac2">Ports referenced in these notes</p>
             <ul className="mt-4 flex flex-wrap gap-2">
               {market.ports.map((port) => <li key={port} className="rounded-full border border-[#b9d3e8] bg-white/70 px-3 py-1 text-sm text-[#31485f]">{port}</li>)}
             </ul>
@@ -67,20 +67,20 @@ export default async function MarketPage({ params }: { params: Promise<{ country
         </div>
       </Chapter>
 
-      <Chapter index="03" eyebrow="Survey workflow" title="How survey teams can evaluate the software." tone="mist">
+      <Chapter index="03" eyebrow="Survey workflow" title="How Survey Teams Can Evaluate the Software." tone="mist">
         <div className="space-y-6">
           <Steps items={market.workflow.map((step, i) => ({ meta: `Step ${i + 1}`, title: step.split(/[.:]/)[0].slice(0, 70), body: step }))} />
           <InlineLink href="/solutions/space-bqs">Explore Space BQS features and workflow →</InlineLink>
         </div>
       </Chapter>
 
-      <Chapter index="04" eyebrow="Standards and procedures" title="Verify the requirements for each operation." tone="white">
+      <Chapter index="04" eyebrow="Standards and procedures" title="Verify the Requirements for Each Operation." tone="white">
         <div className="space-y-6">
           <Notice label="Standards note">{market.standardsNote}</Notice>
           <Tiles>
             {market.sources.map((source) => (
               <Tile key={source.url} art="doc" tag="Source" title={source.label}>
-                <a href={source.url} target="_blank" rel="noreferrer" className="font-semibold text-[#032aac] underline underline-offset-4">Open source ↗</a>
+                <a href={source.url} target="_blank" rel="noreferrer" className="font-semibold k-ac underline underline-offset-4">Open source ↗</a>
               </Tile>
             ))}
           </Tiles>
@@ -88,7 +88,7 @@ export default async function MarketPage({ params }: { params: Promise<{ country
         </div>
       </Chapter>
 
-      <Chapter index="05" eyebrow="Questions" title={`Space BQS in ${market.country}.`} tone="mist">
+      <Chapter index="05" eyebrow="Questions" title={`Space BQS In ${market.country}.`} tone="mist">
         <FaqList items={market.faqs} />
       </Chapter>
 

@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
-import EditorialHero, { HeroImage } from "./EditorialHero";
+import { HeroImage } from "./EditorialHero";
 import ScrollReveal from "./ScrollReveal";
 import WaveTransition from "./WaveTransition";
 import { CountUp, GlowScope } from "./Motion";
@@ -13,48 +13,10 @@ import { CountUp, GlowScope } from "./Motion";
 type Action = { href: string; label: string };
 type Trail = { href: string; label: string }[];
 
-const focusRing = "focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#032aac]";
+const focusRing = "focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[color:var(--ac)]";
 
 /* ─── Hero ─── */
-export function PageHero({
-  href,
-  crumb,
-  parent,
-  eyebrow,
-  title,
-  description,
-  visual,
-  primaryAction,
-  secondaryAction,
-  waveTo = "#f7fbfd",
-}: {
-  href: string;
-  crumb: string;
-  parent?: { href: string; label: string };
-  eyebrow: string;
-  title: string;
-  description: string;
-  visual?: ReactNode;
-  primaryAction?: Action;
-  secondaryAction?: Action;
-  waveTo?: string;
-}) {
-  const trail: Trail = [{ href: "/", label: "Home" }, ...(parent ? [parent] : []), { href, label: crumb }];
-  return (
-    <>
-      <EditorialHero
-        trail={trail}
-        eyebrow={eyebrow}
-        title={title}
-        description={description}
-        visual={visual}
-        primaryAction={primaryAction}
-        secondaryAction={secondaryAction}
-      />
-      <div className="hero-wave"><WaveTransition variant="swell" to={waveTo} accent="#7fbecb" /></div>
-    </>
-  );
-}
+export { default as PageHero } from "./PageHero";
 
 export { HeroImage };
 
@@ -62,14 +24,14 @@ export { HeroImage };
 export function HeroFacts({ title, rows }: { title: string; rows: { label: string; value: string }[] }) {
   return (
     <div className="relative">
-    <span aria-hidden="true" className="aurora-orb -left-6 top-4 size-44 bg-[#19b5c9]/45" />
-    <span aria-hidden="true" className="aurora-orb -bottom-8 right-0 size-52 bg-[#1b4fd1]/55" />
-    <div className="glass-card-dark relative overflow-hidden rounded-[1.65rem] p-7 sm:p-9">
+    <span aria-hidden="true" className="aurora-orb orb-b -left-6 top-4 size-44" />
+    <span aria-hidden="true" className="aurora-orb orb-a -bottom-8 right-0 size-52" />
+    <div className="glass-card-dark relative overflow-hidden rounded-[var(--r4)] p-7 sm:p-9">
       <svg aria-hidden="true" viewBox="0 0 600 160" preserveAspectRatio="none" className="pointer-events-none absolute inset-x-0 bottom-0 h-32 w-full opacity-60">
         <path d="M0 90 C 80 40, 160 140, 260 90 S 440 40, 600 95 V160 H0Z" fill="rgba(25,181,201,.10)" />
         <path d="M0 90 C 80 40, 160 140, 260 90 S 440 40, 600 95" fill="none" stroke="rgba(125,225,229,.55)" strokeWidth="1.5" />
       </svg>
-      <p className="relative font-mono text-[10px] font-semibold uppercase tracking-[.2em] text-[#7de1e5]">{title}</p>
+      <p className="relative font-mono text-[10px] font-semibold uppercase tracking-[.2em] k-hi">{title}</p>
       <dl className="relative mt-5">
         {rows.map((row) => (
           <div key={row.label} className="flex items-baseline justify-between gap-6 border-t border-white/10 py-4 first:border-t-0 sm:py-5">
@@ -88,11 +50,11 @@ export function HeroFacts({ title, rows }: { title: string; rows: { label: strin
 export function HeroArt({ kind, title, caption }: { kind: ArtKind; title: string; caption?: string }) {
   return (
     <div className="relative">
-      <span aria-hidden="true" className="aurora-orb -left-6 top-4 size-44 bg-[#19b5c9]/45" />
-      <span aria-hidden="true" className="aurora-orb -bottom-8 right-0 size-52 bg-[#1b4fd1]/55" />
-      <div className="glass-card-dark relative overflow-hidden rounded-[1.65rem] p-8 sm:p-10">
+      <span aria-hidden="true" className="aurora-orb orb-b -left-6 top-4 size-44" />
+      <span aria-hidden="true" className="aurora-orb orb-a -bottom-8 right-0 size-52" />
+      <div className="glass-card-dark relative overflow-hidden rounded-[var(--r4)] p-8 sm:p-10">
         <CardArt kind={kind} tone="dark" className="!h-40 !w-full max-w-xs" />
-        <p className="relative mt-6 font-mono text-[10px] font-semibold uppercase tracking-[.2em] text-[#7de1e5]">{title}</p>
+        <p className="relative mt-6 font-mono text-[10px] font-semibold uppercase tracking-[.2em] k-hi">{title}</p>
         {caption && <p className="relative mt-2 max-w-sm font-display text-xl font-semibold leading-snug text-white">{caption}</p>}
       </div>
     </div>
@@ -101,10 +63,10 @@ export function HeroArt({ kind, title, caption }: { kind: ArtKind; title: string
 
 /* ─── Chapter: numbered section with a sticky heading column ─── */
 const tones = {
-  light: { fill: "#f7fbfd", accent: "#8fc9d6", bg: "bg-[#f7fbfd]", title: "text-[#031038]", lede: "text-[#52657c]", eyebrow: "text-[#032aac]", num: "text-[#032aac]/15" },
-  white: { fill: "#ffffff", accent: "#a9d3ea", bg: "bg-white", title: "text-[#031038]", lede: "text-[#52657c]", eyebrow: "text-[#032aac]", num: "text-[#032aac]/15" },
-  mist: { fill: "#eaf4f9", accent: "#7fbecb", bg: "bg-[#eaf4f9]", title: "text-[#031038]", lede: "text-[#445b73]", eyebrow: "text-[#032aac]", num: "text-[#032aac]/15" },
-  dark: { fill: "#031038", accent: "#19b5c9", bg: "bg-[#031038]", title: "text-white", lede: "text-[#c5d2e7]", eyebrow: "text-[#7de1e5]", num: "text-white/10" },
+  light: { fill: "var(--paper)", accent: "var(--wave-accent)", bg: "k-bg-paper", title: "text-[#031038]", lede: "text-[#52657c]", eyebrow: "k-ac", num: "k-ac opacity-15" },
+  white: { fill: "#ffffff", accent: "var(--wave-accent)", bg: "bg-white", title: "text-[#031038]", lede: "text-[#52657c]", eyebrow: "k-ac", num: "k-ac opacity-15" },
+  mist: { fill: "var(--tint)", accent: "var(--wave-accent)", bg: "k-bg-tint", title: "text-[#031038]", lede: "text-[#445b73]", eyebrow: "k-ac", num: "k-ac opacity-15" },
+  dark: { fill: "var(--dark)", accent: "var(--line)", bg: "k-bg-dark", title: "text-white", lede: "text-[#c5d2e7]", eyebrow: "k-hi", num: "text-white/10" },
 } as const;
 
 const WAVES = ["swell", "sweep", "crest", "ripple", "deep"] as const;
@@ -129,7 +91,8 @@ export function Chapter({
   children: ReactNode;
 }) {
   const t = tones[tone];
-  const seed = Number.parseInt(index ?? "", 10) || title.length;
+  const parsed = Number.parseInt(index ?? "", 10);
+  const seed = Number.isNaN(parsed) ? title.length : parsed;
   return (
     <>
     {wave && (
@@ -137,26 +100,26 @@ export function Chapter({
         <WaveTransition variant={WAVES[seed % WAVES.length]} to={t.fill} accent={t.accent} flip={seed % 2 === 0} />
       </div>
     )}
-    <section id={id} className={`relative overflow-clip ${t.bg} py-20 [contain-intrinsic-size:auto_720px] [content-visibility:auto] sm:py-24 lg:py-28`}>
+    <section id={id} data-par={seed % 2 === 0 ? "even" : "odd"} data-n={seed % 4} data-dark={tone === "dark"} className={`ch-sec relative overflow-clip ${t.bg} py-20 [contain-intrinsic-size:auto_720px] [content-visibility:auto] sm:py-24 lg:py-28`}>
       {tone === "dark" ? (
-        <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_85%_10%,rgba(25,181,201,.16),transparent_40%)]" />
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0" style={{ background: "radial-gradient(ellipse at 85% 10%, var(--glow-a), transparent 40%)" }} />
       ) : (
         <>
-          <span aria-hidden="true" className="aurora-orb -right-24 top-32 size-[26rem] bg-[#7fc4f2]/55" />
-          <span aria-hidden="true" className="aurora-orb -left-28 bottom-0 size-[24rem] bg-[#5fd3d8]/40" />
+          <span aria-hidden="true" className="aurora-orb orb-a -right-24 top-32 size-[26rem]" />
+          <span aria-hidden="true" className="aurora-orb orb-b -left-28 bottom-0 size-[24rem]" />
         </>
       )}
-      <GlowScope className="relative mx-auto grid max-w-7xl gap-10 px-5 sm:px-8 lg:grid-cols-[minmax(0,.85fr)_minmax(0,1.5fr)] lg:gap-16 lg:px-10">
-        <ScrollReveal className="lg:sticky lg:top-28 lg:self-start">
-          {index && <p aria-hidden="true" className={`font-display text-7xl font-semibold leading-none tracking-tighter sm:text-8xl ${t.num}`}>{index}</p>}
+      <GlowScope className="ch-grid relative mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
+        <ScrollReveal className="ch-head">
+          {index && <p aria-hidden="true" className={`ch-index font-display text-7xl font-semibold leading-none tracking-tighter sm:text-8xl ${t.num}`}>{index}</p>}
           {eyebrow && (
-            <p className={`mt-3 flex items-center gap-2 font-mono text-[10px] font-semibold uppercase tracking-[.2em] sm:text-xs ${t.eyebrow}`}>
+            <p className={`ch-eyebrow mt-3 flex items-center gap-2 font-mono text-[10px] font-semibold uppercase tracking-[.2em] sm:text-xs ${t.eyebrow}`}>
               <span aria-hidden="true" className="rule-grow h-px w-8 bg-current opacity-60" />
               {eyebrow}
             </p>
           )}
           <h2 className={`mt-4 font-display text-3xl font-semibold leading-[1.05] tracking-[-.03em] sm:text-4xl lg:text-[2.6rem] ${t.title}`}>{title}</h2>
-          {lede && <p className={`mt-5 max-w-md text-base leading-7 ${t.lede}`}>{lede}</p>}
+          {lede && <p className={`ch-lede mt-5 max-w-md text-base leading-7 ${t.lede}`}>{lede}</p>}
         </ScrollReveal>
         <div className="min-w-0">{children}</div>
       </GlowScope>
@@ -174,21 +137,21 @@ export function Ledger({
   dark?: boolean;
 }) {
   return (
-    <ScrollReveal as="ol" stagger className={`border-t ${dark ? "border-white/15" : "border-[#c9dce8]"}`}>
+    <ScrollReveal as="ol" stagger className={`border-t ${dark ? "border-white/15" : "k-rule"}`}>
       {items.map((item, i) => (
-        <li key={item.title} className={`ledger-row group relative grid gap-x-6 gap-y-2 border-b py-7 sm:grid-cols-[3.5rem_minmax(0,1fr)_auto] sm:py-8 ${dark ? "border-white/15" : "border-[#c9dce8]"}`}>
-          <span className={`font-mono text-xs font-semibold tracking-widest ${dark ? "text-[#7de1e5]" : "text-[#032aac]"}`}>{String(i + 1).padStart(2, "0")}</span>
+        <li key={item.title} className={`ledger-row group relative grid gap-x-6 gap-y-2 border-b py-7 sm:grid-cols-[3.5rem_minmax(0,1fr)_auto] sm:py-8 ${dark ? "border-white/15" : "k-rule"}`}>
+          <span className={`font-mono text-xs font-semibold tracking-widest ${dark ? "k-hi" : "k-ac"}`}>{String(i + 1).padStart(2, "0")}</span>
           <div>
-            {item.tag && <p className={`mb-2 font-mono text-[10px] uppercase tracking-[.18em] ${dark ? "text-white/50" : "text-[#176a8e]"}`}>{item.tag}</p>}
+            {item.tag && <p className={`mb-2 font-mono text-[10px] uppercase tracking-[.18em] ${dark ? "text-white/50" : "k-ac2"}`}>{item.tag}</p>}
             <h3 className={`font-display text-xl font-semibold tracking-tight sm:text-2xl ${dark ? "text-white" : "text-[#031038]"}`}>
               {item.href ? (
-                <Link href={item.href} className={`transition-colors after:absolute after:inset-0 ${dark ? "group-hover:text-[#7de1e5]" : "group-hover:text-[#032aac]"} ${focusRing}`}>{item.title}</Link>
+                <Link href={item.href} className={`transition-colors after:absolute after:inset-0 ${dark ? "group-hover:text-[color:var(--hi)]" : "group-hover:text-[color:var(--ac)]"} ${focusRing}`}>{item.title}</Link>
               ) : item.title}
             </h3>
             <div className={`mt-2 max-w-2xl text-[15px] leading-7 ${dark ? "text-[#c5d2e7]" : "text-[#52657c]"}`}>{item.body}</div>
           </div>
           {item.href && (
-            <span aria-hidden="true" className={`mt-1 hidden items-center gap-2 self-start text-sm font-semibold sm:inline-flex ${dark ? "text-[#7de1e5]" : "text-[#032aac]"}`}>
+            <span aria-hidden="true" className={`mt-1 hidden items-center gap-2 self-start text-sm font-semibold sm:inline-flex ${dark ? "k-hi" : "k-ac"}`}>
               {item.cta ?? "Explore"}
               <span className={`grid size-9 place-items-center rounded-full border transition group-hover:translate-x-1 motion-reduce:transform-none ${dark ? "border-white/25 group-hover:bg-white/10" : "border-[#b9d3e8] group-hover:bg-white"}`}><ArrowRight className="size-4" /></span>
             </span>
@@ -206,8 +169,8 @@ export function Tiles({ children, cols = 2 }: { children: ReactNode; cols?: 2 | 
 
 const tileTone = {
   light: "glass-card glass-lift text-[#031038]",
-  dark: "border-white/10 bg-[linear-gradient(150deg,#10264d,#07142f)] text-white hover:border-[#19b5c9]/60",
-  accent: "border-transparent bg-[radial-gradient(ellipse_at_90%_0%,rgba(63,185,230,.4),transparent_60%),linear-gradient(145deg,#0738b9,#032aac_55%,#062066)] text-white",
+  dark: "border-white/10 k-grad-dark text-white hover:border-[color:var(--line)]",
+  accent: "border-transparent k-grad-accent text-white",
 } as const;
 
 const DEFAULT_ART: ArtKind[] = ["wave", "nodes", "gauge", "flow", "shield", "sync", "bars", "stack"];
@@ -235,14 +198,14 @@ export function Tile({
   const light = tone === "light";
   const artKind = art === false ? undefined : art ?? DEFAULT_ART[hashOf(title) % DEFAULT_ART.length];
   return (
-    <article className={`group relative flex min-h-full flex-col overflow-hidden rounded-[1.6rem] border p-7 transition duration-300 hover:-translate-y-1 motion-reduce:transform-none motion-reduce:transition-none sm:p-9 ${tileTone[tone]} ${light ? "shadow-[0_18px_40px_-30px_rgba(3,42,172,.4)]" : "shadow-[0_30px_70px_-40px_rgba(3,16,56,.9)]"} ${className}`}>
+    <article className={`group relative flex min-h-full flex-col overflow-hidden rounded-[var(--r1)] border p-7 transition duration-300 hover:-translate-y-1 motion-reduce:transform-none motion-reduce:transition-none sm:p-9 ${tileTone[tone]} ${light ? "shadow-[0_18px_40px_-30px_rgba(3,42,172,.4)]" : "shadow-[0_30px_70px_-40px_rgba(3,16,56,.9)]"} ${className}`}>
       {!light && <div aria-hidden="true" className="absolute -right-16 -top-16 size-56 rounded-full border border-white/10" />}
       {artKind && <CardArt kind={artKind} tone={light ? "light" : "dark"} className="relative mb-6" />}
-      {tag && <p className={`relative font-mono text-[10px] font-semibold uppercase tracking-[.2em] ${light ? "text-[#176a8e]" : "text-[#7de1e5]"}`}>{tag}</p>}
+      {tag && <p className={`relative font-mono text-[10px] font-semibold uppercase tracking-[.2em] ${light ? "k-ac2" : "k-hi"}`}>{tag}</p>}
       <h3 className="relative mt-3 font-display text-2xl font-semibold leading-tight tracking-tight sm:text-[1.7rem]">{title}</h3>
       <div className={`relative mt-3 flex-1 text-[15px] leading-7 ${light ? "text-[#52657c]" : "text-[#c5d2e7]"}`}>{children}</div>
       {href && (
-        <Link href={href} className={`relative mt-7 inline-flex min-h-11 items-center gap-2 self-start text-sm font-semibold after:absolute after:inset-[-3rem] after:content-[''] ${light ? "text-[#032aac]" : "text-[#b9f1e8]"} ${focusRing}`}>
+        <Link href={href} className={`relative mt-7 inline-flex min-h-11 items-center gap-2 self-start text-sm font-semibold after:absolute after:inset-[-3rem] after:content-[''] ${light ? "k-ac" : "text-[color:var(--btn)]"} ${focusRing}`}>
           {cta}
           <ArrowRight aria-hidden="true" className="size-4 transition-transform group-hover:translate-x-1 motion-reduce:transform-none" />
         </Link>
@@ -255,10 +218,10 @@ export function Tile({
 export function StatStrip({ items, tone = "light" }: { items: { value: string; label: string }[]; tone?: "light" | "dark" }) {
   const dark = tone === "dark";
   return (
-    <ScrollReveal as="dl" stagger className={`${dark ? "glass-card-dark" : "glass-card"} grid grid-cols-2 gap-px overflow-hidden rounded-[1.4rem] ${items.length === 3 ? "lg:grid-cols-3" : "lg:grid-cols-4"}`}>
+    <ScrollReveal as="dl" stagger className={`${dark ? "glass-card-dark" : "glass-card"} grid grid-cols-2 gap-px overflow-hidden rounded-[var(--r2)] ${items.length === 3 ? "lg:grid-cols-3" : "lg:grid-cols-4"}`}>
       {items.map((item) => (
         <div key={item.label} className="p-6 sm:p-8 outline outline-1 -outline-offset-[0.5px] outline-[#9db8c9]/30">
-          <dd className={`font-display text-4xl font-semibold tracking-tight sm:text-5xl ${dark ? "text-white" : "text-[#032aac]"}`}>{/^\d+$/.test(item.value) ? <CountUp to={Number(item.value)} /> : item.value}</dd>
+          <dd className={`font-display text-4xl font-semibold tracking-tight sm:text-5xl ${dark ? "text-white" : "k-ac"}`}>{/^\d+$/.test(item.value) ? <CountUp to={Number(item.value)} /> : item.value}</dd>
           <dt className={`mt-2 font-mono text-[10px] uppercase tracking-[.16em] ${dark ? "text-white/55" : "text-[#52657c]"}`}>{item.label}</dt>
         </div>
       ))}
@@ -282,7 +245,7 @@ export function Split({
 }) {
   return (
     <div className={`grid gap-8 ${reverse ? "[&>figure]:order-2" : ""}`}>
-      <figure className="relative aspect-[16/10] overflow-hidden rounded-[1.8rem] border border-[#d3e4ee] bg-[#10264d] shadow-[0_30px_70px_-40px_rgba(3,16,56,.7)]">
+      <figure className="relative aspect-[16/10] overflow-hidden rounded-[var(--r4)] border border-[#d3e4ee] bg-[#10264d] shadow-[0_30px_70px_-40px_rgba(3,16,56,.7)]">
         <Image src={src} alt={alt} fill sizes="(max-width: 1024px) 100vw, 60vw" className="object-cover" />
         <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-[#031038]/70 via-transparent to-transparent" />
         {caption && <figcaption className="absolute inset-x-0 bottom-0 p-5 font-mono text-[10px] uppercase tracking-[.16em] text-white/85 sm:p-6">{caption}</figcaption>}
@@ -295,8 +258,8 @@ export function Split({
 /* ─── Scope note ─── */
 export function Notice({ label = "Scope", children }: { label?: string; children: ReactNode }) {
   return (
-    <aside className="glass-card rounded-r-2xl border-l-[3px] border-l-[#19b5c9] p-6 sm:p-7">
-      <p className="font-mono text-[10px] font-bold uppercase tracking-[.18em] text-[#176a8e]">{label}</p>
+    <aside className="glass-card rounded-r-2xl border-l-[3px] border-l-[color:var(--line)] p-6 sm:p-7">
+      <p className="font-mono text-[10px] font-bold uppercase tracking-[.18em] k-ac2">{label}</p>
       <div className="mt-2 text-[15px] leading-7 text-[#31485f]">{children}</div>
     </aside>
   );
@@ -308,10 +271,10 @@ export function Steps({ items, dark = false }: { items: { title: string; body: R
     <ScrollReveal as="ol" stagger className="relative grid gap-4 sm:gap-5">
       <span aria-hidden="true" className={`scroll-line absolute bottom-10 left-[1.65rem] top-10 w-px ${dark ? "bg-white/25" : "bg-[#6fa6c2]"}`} />
       {items.map((item, i) => (
-        <li key={item.title} className={`${dark ? "glass-card-dark" : "glass-card"} relative grid grid-cols-[3.3rem_minmax(0,1fr)] gap-4 rounded-[1.4rem] p-5 sm:gap-6 sm:p-7`}>
-          <span aria-hidden="true" className={`node-ping relative z-10 grid size-[3.3rem] place-items-center rounded-full font-mono text-sm font-semibold ${dark ? "bg-[#b9f1e8] text-[#062141]" : "bg-[#032aac] text-white shadow-[0_10px_24px_-10px_rgba(3,42,172,.8)]"}`}>{String(i + 1).padStart(2, "0")}</span>
+        <li key={item.title} className={`${dark ? "glass-card-dark" : "glass-card"} relative grid grid-cols-[3.3rem_minmax(0,1fr)] gap-4 rounded-[var(--r2)] p-5 sm:gap-6 sm:p-7`}>
+          <span aria-hidden="true" className={`node-ping relative z-10 grid size-[3.3rem] place-items-center rounded-full font-mono text-sm font-semibold ${dark ? "k-bg-btn" : "k-bg-ac text-white shadow-[0_10px_24px_-10px_var(--ac)]"}`}>{String(i + 1).padStart(2, "0")}</span>
           <div>
-            {item.meta && <p className={`font-mono text-[10px] font-semibold uppercase tracking-[.18em] ${dark ? "text-[#7de1e5]" : "text-[#176a8e]"}`}>{item.meta}</p>}
+            {item.meta && <p className={`font-mono text-[10px] font-semibold uppercase tracking-[.18em] ${dark ? "k-hi" : "k-ac2"}`}>{item.meta}</p>}
             <h3 className={`mt-1 font-display text-xl font-semibold tracking-tight sm:text-2xl ${dark ? "text-white" : "text-[#031038]"}`}>{item.title}</h3>
             <div className={`mt-2 max-w-2xl text-[15px] leading-7 ${dark ? "text-[#c5d2e7]" : "text-[#52657c]"}`}>{item.body}</div>
           </div>
@@ -332,16 +295,16 @@ export function Compare({
   rows: { topic: string; a: ReactNode; b: ReactNode }[];
 }) {
   return (
-    <div className="glass-card overflow-hidden rounded-[1.6rem]">
-      <div className="hidden grid-cols-[.8fr_1fr_1fr] gap-6 border-b border-[#c9dce8] bg-white/40 px-7 py-4 font-mono text-[10px] font-semibold uppercase tracking-[.18em] text-[#176a8e] md:grid">
-        <span>Topic</span><span>{left}</span><span className="text-[#032aac]">{right}</span>
+    <div className="glass-card overflow-hidden rounded-[var(--r1)]">
+      <div className="hidden grid-cols-[.8fr_1fr_1fr] gap-6 border-b k-rule bg-white/40 px-7 py-4 font-mono text-[10px] font-semibold uppercase tracking-[.18em] k-ac2 md:grid">
+        <span>Topic</span><span>{left}</span><span className="k-ac">{right}</span>
       </div>
       <ScrollReveal as="dl" stagger>
         {rows.map((row) => (
-          <div key={row.topic} className="grid gap-2 border-b border-[#c9dce8]/70 px-5 py-6 last:border-b-0 md:grid-cols-[.8fr_1fr_1fr] md:gap-6 md:px-7">
+          <div key={row.topic} className="grid gap-2 border-b k-rule px-5 py-6 last:border-b-0 md:grid-cols-[.8fr_1fr_1fr] md:gap-6 md:px-7">
             <dt className="font-display text-lg font-semibold text-[#031038]">{row.topic}</dt>
-            <dd className="text-[15px] leading-7 text-[#52657c]"><span className="mb-1 block font-mono text-[10px] uppercase tracking-[.16em] text-[#176a8e] md:hidden">{left}</span>{row.a}</dd>
-            <dd className="text-[15px] leading-7 text-[#031038]"><span className="mb-1 block font-mono text-[10px] uppercase tracking-[.16em] text-[#032aac] md:hidden">{right}</span>{row.b}</dd>
+            <dd className="text-[15px] leading-7 text-[#52657c]"><span className="mb-1 block font-mono text-[10px] uppercase tracking-[.16em] k-ac2 md:hidden">{left}</span>{row.a}</dd>
+            <dd className="text-[15px] leading-7 text-[#031038]"><span className="mb-1 block font-mono text-[10px] uppercase tracking-[.16em] k-ac md:hidden">{right}</span>{row.b}</dd>
           </div>
         ))}
       </ScrollReveal>
@@ -352,12 +315,12 @@ export function Compare({
 /* ─── Checklist: glass panel of verifiable items ─── */
 export function Checklist({ title, items, dark = false }: { title?: string; items: ReactNode[]; dark?: boolean }) {
   return (
-    <div className={`${dark ? "glass-card-dark" : "glass-card"} rounded-[1.6rem] p-6 sm:p-8`}>
-      {title && <p className={`font-mono text-[10px] font-semibold uppercase tracking-[.2em] ${dark ? "text-[#7de1e5]" : "text-[#176a8e]"}`}>{title}</p>}
+    <div className={`${dark ? "glass-card-dark" : "glass-card"} rounded-[var(--r1)] p-6 sm:p-8`}>
+      {title && <p className={`font-mono text-[10px] font-semibold uppercase tracking-[.2em] ${dark ? "k-hi" : "k-ac2"}`}>{title}</p>}
       <ScrollReveal as="ul" stagger className={`${title ? "mt-5" : ""} space-y-4`}>
         {items.map((item, i) => (
           <li key={i} className={`flex gap-3 text-[15px] leading-7 ${dark ? "text-[#dbe5f5]" : "text-[#31485f]"}`}>
-            <svg aria-hidden="true" viewBox="0 0 20 20" className={`check-draw mt-1 size-5 shrink-0 ${dark ? "text-[#7de1e5]" : "text-[#032aac]"}`} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="10" cy="10" r="8" /><path d="m6.5 10.2 2.4 2.4 4.6-5" /></svg>
+            <svg aria-hidden="true" viewBox="0 0 20 20" className={`check-draw mt-1 size-5 shrink-0 ${dark ? "k-hi" : "k-ac"}`} fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><circle cx="10" cy="10" r="8" /><path d="m6.5 10.2 2.4 2.4 4.6-5" /></svg>
             <span>{item}</span>
           </li>
         ))}
@@ -479,7 +442,7 @@ export function Reveal({ children, className = "", stagger = false }: { children
 export function PullStatement({ children }: { children: ReactNode }) {
   return (
     <p className="font-display text-2xl font-semibold leading-snug tracking-tight text-[#031038] sm:text-3xl lg:text-[2.2rem]">
-      <span aria-hidden="true" className="mb-5 block h-px w-14 bg-[#19b5c9]" />
+      <span aria-hidden="true" className="mb-5 block h-px w-14 k-bg-line" />
       {children}
     </p>
   );
@@ -498,22 +461,22 @@ export function CtaBand({
   secondary?: Action;
 }) {
   return (
-    <section className="relative isolate overflow-hidden bg-[#031038] py-20 text-white sm:py-28">
+    <section className="relative isolate overflow-hidden k-bg-dark py-20 text-white sm:py-28">
       <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_75%_30%,rgba(25,181,201,.22),transparent_40%),radial-gradient(ellipse_at_10%_100%,rgba(27,79,209,.35),transparent_45%)]" />
       <div aria-hidden="true" className="absolute -right-40 -top-24 -z-10 size-[34rem] rounded-full border border-white/[.07]" />
       <div aria-hidden="true" className="absolute -right-16 top-4 -z-10 size-[22rem] rounded-full border border-white/[.07]" />
       <ScrollReveal className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
-        <p className="flex items-center gap-2 font-mono text-[10px] font-semibold uppercase tracking-[.2em] text-[#7de1e5] sm:text-xs">
-          <span aria-hidden="true" className="size-1.5 rounded-full bg-[#7de1e5] shadow-[0_0_16px_#7de1e5]" />
+        <p className="flex items-center gap-2 font-mono text-[10px] font-semibold uppercase tracking-[.2em] k-hi sm:text-xs">
+          <span aria-hidden="true" className="size-1.5 rounded-full k-bg-line shadow-[0_0_16px_var(--hi)]" />
           Next step
         </p>
         <h2 className="mt-5 max-w-3xl font-display text-4xl font-semibold leading-[1] tracking-[-.04em] sm:text-6xl">{title}</h2>
         <p className="mt-6 max-w-xl text-base leading-7 text-[#c5d2e7] sm:text-lg sm:leading-8">{description}</p>
         <div className="mt-9 flex flex-wrap items-center gap-3">
-          <Link href={primary.href} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#b9f1e8] px-6 py-3 text-sm font-semibold text-[#062141] shadow-[0_12px_35px_-16px_rgba(125,225,229,.75)] transition hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#b9f1e8] motion-reduce:transition-none">
+          <Link href={primary.href} className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full bg-[#b9f1e8] px-6 py-3 text-sm font-semibold text-[#062141] shadow-[0_12px_35px_-16px_rgba(125,225,229,.75)] transition hover:bg-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[color:var(--btn)] motion-reduce:transition-none">
             {primary.label}<ArrowUpRight aria-hidden="true" className="size-4" />
           </Link>
-          <Link href={secondary.href} className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/20 px-6 py-3 text-sm font-semibold text-white/90 transition hover:border-white/50 hover:bg-white/[.06] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#b9f1e8] motion-reduce:transition-none">
+          <Link href={secondary.href} className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/20 px-6 py-3 text-sm font-semibold text-white/90 transition hover:border-white/50 hover:bg-white/[.06] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[color:var(--btn)] motion-reduce:transition-none">
             {secondary.label}
           </Link>
         </div>

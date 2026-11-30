@@ -35,7 +35,7 @@ export default function OceanVideoSection({ embedded = false, active = true }: {
            Mobile Deck Tool · iOS &amp; Android
         </p>
         <h2 id="ocean-video-heading" className="max-w-2xl font-display text-4xl font-bold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl">
-          From deck to desk.<br />See it in action.
+          From Deck to Desk.<br />See It in Action.
         </h2>
         <p className="mt-6 max-w-md text-base leading-relaxed text-white/80 sm:text-lg">
           Watch the actual Space BQS app walkthrough: choose a vessel, enter tank readings, and review the calculation. Capture offline on deck. Review in the office.

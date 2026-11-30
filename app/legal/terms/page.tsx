@@ -14,15 +14,15 @@ export default function Page() {
         href="/legal/terms"
         crumb="Terms"
         eyebrow="Website policy"
-        title="Terms of use."
+        title="Terms of Use."
         description="Product and survey-service boundaries described on this site."
-        visual={<HeroArt kind="shield" title="Website policy" caption="Product and survey-service boundaries." />}
+        visual={<HeroArt kind="shield" title="Website Policy" caption="Product and survey-service boundaries." />}
       />
-      <Chapter index="01" eyebrow="Product scope" title="What the product is, and is not.">
+      <Chapter index="01" eyebrow="Product scope" title="What the Product Is, and Is Not.">
         <Ledger items={[
-          { title: "Quantity measurement only", body: "Space BQS provides independent quantity measurement only. Reports state measured quantity with method and version." },
-          { title: "Quality testing is out of scope", body: "Fuel-quality testing and laboratory analysis are not part of the product." },
-          { title: "Settlement stays with the parties", body: "Commercial settlement remains between the parties." },
+          { title: "Quantity Measurement Only", body: "Space BQS provides independent quantity measurement only. Reports state measured quantity with method and version." },
+          { title: "Quality Testing Is Out of Scope", body: "Fuel-quality testing and laboratory analysis are not part of the product." },
+          { title: "Settlement Stays With the Parties", body: "Commercial settlement remains between the parties." },
         ]} />
       </Chapter>
     </div>

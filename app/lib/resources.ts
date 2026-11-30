@@ -14,18 +14,18 @@ export type Resource = {
 export const RESOURCES: Resource[] = [
   {
     "slug": "what-is-bunker-quantity-survey",
-    "title": "What is a bunker quantity survey?",
+    "title": "What Is a Bunker Quantity Survey?",
     "description": "Simple explanation for survey teams: what happens on board and what your clients receive.",
     "updated": "2026-11-23",
     "answer": "A bunker quantity survey records how much fuel is measured on a vessel during a delivery or at a specified point in a voyage. Survey teams record tank readings and relevant inputs, then compare the resulting quantity with delivery documents under the applicable contract and procedure.",
     "body": [],
     "sections": [
-      { "heading": "How a bunker quantity survey works", "body": [
+      { "heading": "How a Bunker Quantity Survey Works", "body": [
         "A bunker quantity survey is performed by a marine survey team. Space BQS provides software for recording survey information and supporting calculation and report workflows; it does not send surveyors to vessels.",
         "The survey team records vessel and delivery details, tank soundings or ullages, temperature, free water where measured, fuel grade, density, and the supplier's Bunker Delivery Note (BDN). The applicable process depends on the contract, port procedure, and measurement method used.",
         "A software workflow can organize the readings, apply configured calculation inputs, support supervisor review, and prepare PDF or Excel report outputs. The report documents its inputs; it does not itself decide contractual liability or prove fuel quality."
       ] },
-      { "heading": "Where Space BQS fits", "body": [
+      { "heading": "Where Space BQS Fits", "body": [
         "Space BQS supports bunker delivery, Remaining On Board (ROB), and debunkering workflows for survey firms. The mobile app supports field capture, while the web platform supports review and report workflows.",
         "The sample report and calculation-method pages provide additional detail about product outputs and calculation inputs."
       ] }
@@ -55,7 +55,7 @@ export const RESOURCES: Resource[] = [
   },
   {
     "slug": "ullage-vs-sounding",
-    "title": "Ullage vs sounding, simply",
+    "title": "Ullage vs Sounding, Simply",
     "description": "Two ways your surveyors read a tank level, and why the app accepts both.",
     "updated": "2026-10-15",
     "answer": "Ullage is the empty space from the top of the tank down to the fuel. Sounding is the fuel depth from the bottom up. Both point to the same volume in the tank table — your surveyors use whichever the ship's tables support.",
@@ -79,7 +79,7 @@ export const RESOURCES: Resource[] = [
   },
   {
     "slug": "bdn-vs-actual",
-    "title": "BDN says X, your team measured Y — what now?",
+    "title": "BDN Says X, Your Team Measured Y — What Now?",
     "description": "What your surveyors hand clients when the supplier receipt and surveyed quantity differ.",
     "updated": "2026-11-23",
     "answer": "A Bunker Delivery Note records the supplier's declared delivery quantity. A survey firm's measurement record is a separate source that can be compared with the BDN using matching units, periods, tanks, and mass basis.",
@@ -107,21 +107,21 @@ export const RESOURCES: Resource[] = [
   },
   {
     "slug": "temperature-correction-explained",
-    "title": "Why temperature changes fuel quantity",
+    "title": "Why Temperature Changes Fuel Quantity",
     "description": "Learn how temperature-based volume correction factors fit into bunker quantity calculations and which inputs affect the result.",
     "updated": "2026-11-23",
     "answer": "A volume correction factor (VCF) is used by applicable petroleum measurement methods to relate observed volume to a base-temperature volume. The factor depends on the method, product classification, reference density, observed temperature, and units used.",
     "body": [],
     "sections": [
-      { "heading": "What a volume correction factor does", "body": [
+      { "heading": "What a Volume Correction Factor Does", "body": [
         "Liquid petroleum volume varies with temperature. A VCF is applied as part of a defined method to adjust observed volume to specified base conditions before converting volume to mass.",
         "Do not use a generic example factor in place of a licensed table or the method specified by the applicable contract and survey procedure."
       ] },
-      { "heading": "Check the method and reference data", "body": [
+      { "heading": "Check the Method and Reference Data", "body": [
         "ASTM lists D1250-25 as the active guide for API/ASTM temperature and pressure volume correction factors. The applicable adjunct, table, edition, commodity group, base condition, and product implementation must be verified for the survey.",
         "Space BQS product materials refer to Table 54B. Confirm the production engine version and table source with the product team; this educational page does not reproduce the standard or establish standards compliance."
       ] },
-      { "heading": "Inputs and review", "body": [
+      { "heading": "Inputs and Review", "body": [
         "Typical inputs include observed volume, temperature, reference density, units, and vessel tank calibration data. Survey teams should retain the source values and review the resulting calculation before completing a record."
       ] }
     ],
@@ -146,21 +146,21 @@ export const RESOURCES: Resource[] = [
   },
   {
     "slug": "rob-checklist",
-    "title": "ROB at on-hire and off-hire: checklist for survey teams",
+    "title": "ROB at On-Hire and Off-Hire: Checklist for Survey Teams",
     "description": "Prepare a Remaining On Board (ROB) survey record for a charter start or end, with a clear period and fuel-grade scope.",
     "updated": "2026-11-23",
     "answer": "A Remaining On Board (ROB) survey records fuel quantities at a defined point, such as a charter start or end. To reconcile a period, teams compare opening and closing ROB with bunkers received and other recorded movements, using consistent fuel grades, units, and time boundaries.",
     "body": [],
     "sections": [
-      { "heading": "Define the period and scope", "body": [
+      { "heading": "Define the Period and Scope", "body": [
         "Record the vessel, date and time, port, survey type, fuel grades, and tanks included. The survey firm determines access, measurement scope, and the procedure applicable to its assignment.",
         "Keep opening and closing records distinct when they occur at different charter milestones. Record transfers and deliveries that fall within the period being reconciled."
       ] },
-      { "heading": "Reconcile the fuel movements", "body": [
+      { "heading": "Reconcile the Fuel Movements", "body": [
         "A basic balance for one fuel grade is opening ROB plus receipts, minus transfers out and closing ROB. The calculation is only meaningful when the input figures share the same period, unit, and mass basis.",
         "The balance does not verify the physical measurements or determine contractual settlement. Review the original survey records and the applicable charter terms."
       ] },
-      { "heading": "Where survey software fits", "body": [
+      { "heading": "Where Survey Software Fits", "body": [
         "Space BQS provides software for marine survey firms to capture survey information, support review, and prepare report outputs. The survey firm performs attendance and measurements."
       ] }
     ],
@@ -182,21 +182,21 @@ export const RESOURCES: Resource[] = [
   },
   {
     "slug": "bunker-shortage-claim-checklist",
-    "title": "Bunker shortage claim checklist: what your teams attach",
+    "title": "Bunker Shortage Claim Checklist: What Your Teams Attach",
     "description": "A neutral checklist for comparing measured bunker quantity with a supplier BDN and organizing the survey record.",
     "updated": "2026-11-23",
     "answer": "When a measured bunker quantity differs from the supplier BDN, first confirm the survey scope, period, units, fuel grade, and mass basis. Then review the readings and calculation inputs. Follow the contract and local procedures for any notice or commercial action.",
     "body": [],
     "sections": [
-      { "heading": "Check the comparison", "body": [
+      { "heading": "Check the Comparison", "body": [
         "Confirm that the BDN and survey refer to the same delivery, fuel grade, units, mass basis, tanks, and time period. Note any differences in scope before comparing totals.",
         "Verify the BDN identifier and the vessel and port particulars recorded for the survey. A transcription or period mismatch can make otherwise correct figures incomparable."
       ] },
-      { "heading": "Review survey inputs", "body": [
+      { "heading": "Review Survey Inputs", "body": [
         "Check the recorded tank readings, reference data, temperature, density, free water where measured, and volume-correction method. Keep the method and source versions with the report when the product provides them.",
         "A difference identifies a discrepancy between figures; it does not establish the cause, responsibility, or legal outcome."
       ] },
-      { "heading": "Follow the relevant procedure", "body": [
+      { "heading": "Follow the Relevant Procedure", "body": [
         "Contract terms and port procedures determine whether a notice is needed, the recipient, and any deadline. Consult the responsible survey manager or legal/commercial adviser for case-specific action.",
         "Space BQS is software for survey teams to record and review information. It does not provide legal advice or perform survey attendance."
       ] }
@@ -247,17 +247,17 @@ export const RESOURCES: Resource[] = [
   },
   {
     "slug": "on-off-hire-fuel-settlement",
-    "title": "On/off-hire fuel settlement: the simple math",
+    "title": "On/Off-Hire Fuel Settlement: The Simple Math",
     "description": "Understand the fuel balance between opening and closing ROB, receipts, and other recorded movements.",
     "updated": "2026-11-23",
     "answer": "A basic fuel-consumption balance is opening ROB plus receipts, minus transfers out and closing ROB. Calculate per fuel grade and for a defined period, using consistent units and mass basis. Contractual settlement terms determine how the result is applied.",
     "body": [],
     "sections": [
-      { "heading": "The balance relationship", "body": [
+      { "heading": "The Balance Relationship", "body": [
         "For a defined period and one fuel grade: consumption balance = opening ROB + receipts − transfers out − closing ROB. Include other movements that affect the chosen scope and document the source for each value.",
         "This arithmetic reconciles inputs; it does not verify the measurements or determine contractual settlement."
       ] },
-      { "heading": "Keep records comparable", "body": [
+      { "heading": "Keep Records Comparable", "body": [
         "Use the same fuel grade, units, mass basis, time period, and scope for the opening, receipts, transfers, and closing figures. Keep on-hire and off-hire survey records distinct when they refer to different times or locations.",
         "Space BQS provides software for survey firms to record bunker quantity survey work and prepare report outputs. The survey firm performs attendance and measurements."
       ] }
@@ -280,21 +280,21 @@ export const RESOURCES: Resource[] = [
   },
   {
     "slug": "standards-in-plain-English",
-    "title": "Bunkering standards and quantity measurement: context",
+    "title": "Bunkering Standards and Quantity Measurement: Context",
     "description": "A sourced overview of selected bunkering standards and how their measurement approaches differ from survey software.",
     "updated": "2026-11-23",
     "answer": "Bunkering requirements depend on the port, contract, and measurement method. In Singapore, MPA lists SS 600:2022 for tank gauging and SS 648:2024 for mass-flow metering. ASTM D1250 is a separate guide family for volume correction factors; listing a standard does not certify software compliance.",
     "body": [],
     "sections": [
-      { "heading": "Tank gauging and mass-flow metering are distinct", "body": [
+      { "heading": "Tank Gauging and Mass-Flow Metering Are Distinct", "body": [
         "Singapore MPA's current bunkering standards page describes SS 600:2022 for tank gauging and SS 648:2024 for mass-flow metering. The authority describes tank gauging for specified circumstances, including MFM system failure, subject to its stated procedures.",
         "These standards concern different measurement approaches. A software workflow should not be described as replacing a required measurement method or as receiving port-authority approval unless that is explicitly documented."
       ] },
-      { "heading": "Volume correction reference", "body": [
+      { "heading": "Volume Correction Reference", "body": [
         "ASTM lists D1250-25 as the active guide for API/ASTM temperature and pressure volume correction factors. The applicable adjunct, table, edition, and implementation must be confirmed for a particular calculation.",
         "Space BQS product materials refer to Table 54B. Confirm the exact production implementation and version with the product team. This page does not reproduce ASTM material or determine regulatory compliance."
       ] },
-      { "heading": "Quantity and fuel quality are separate scopes", "body": [
+      { "heading": "Quantity and Fuel Quality Are Separate Scopes", "body": [
         "Space BQS is bunker quantity survey software. It does not perform laboratory fuel-quality testing. Follow the applicable authority and contract documentation for sampling, quality analysis, and other obligations."
       ] }
     ],
@@ -405,15 +405,15 @@ export const RESOURCES: Resource[] = [
     "answer": "A bunker delivery survey records a fuel transfer and compares pre- and post-delivery measurements with delivery information. A Remaining On Board (ROB) survey records fuel quantities at a defined point, such as charter start or end. They have different scopes and should be recorded as distinct survey events.",
     "body": [],
     "sections": [
-      { "heading": "Bunker delivery survey", "body": [
+      { "heading": "Bunker Delivery Survey", "body": [
         "A delivery survey concerns a bunkering transfer. A survey firm defines the tank scope, collects before-and-after readings under its procedure, and records the supplier Bunker Delivery Note (BDN) for comparison.",
         "In Singapore, MPA describes SS 600:2022 tank gauging in specified circumstances and SS 648:2024 mass-flow metering. Follow current port procedures; a software workflow does not replace either measurement method."
       ] },
-      { "heading": "Remaining On Board survey", "body": [
+      { "heading": "Remaining On Board Survey", "body": [
         "An ROB survey records fuel in scope at a point in time. Common business contexts include charter start and end, but the applicable contract and survey instructions define the work.",
         "To reconcile a period, teams compare opening ROB, bunker receipts, other movements, and closing ROB using consistent units, mass basis, fuel grades, and period boundaries."
       ] },
-      { "heading": "What the software supports", "body": [
+      { "heading": "What the Software Supports", "body": [
         "Space BQS provides bunker quantity survey software for marine survey teams. It supports mobile capture, web review, and PDF/Excel report workflows; it does not send surveyors to vessels or decide contractual outcomes."
       ] }
     ],
@@ -438,15 +438,15 @@ export const RESOURCES: Resource[] = [
     "answer": "Reduce spreadsheet risk by separating entered measurements from calculated outputs, validating units and ranges, controlling formula and reference-table versions, reviewing totals, and preserving each final record with its source inputs. These controls can help teams find mistakes; no tool guarantees every survey is error-free.",
     "body": [],
     "sections": [
-      { "heading": "Separate source readings from calculations", "body": [
+      { "heading": "Separate Source Readings From Calculations", "body": [
         "Keep original readings, units, timestamps, fuel grade, and source documents identifiable. Avoid overwriting readings with derived values or converting units without recording the transformation.",
         "For volume-to-mass arithmetic, identify the observed volume, any water deduction, the correction factor, density, base condition, and final unit. Confirm reference values with the applicable survey procedure."
       ] },
-      { "heading": "Control formulas and reference data", "body": [
+      { "heading": "Control Formulas and Reference Data", "body": [
         "Keep dated, reviewed copies of workbooks and record which vessel tank and correction references were used. Validate required fields, review formula changes, and flag missing or out-of-range inputs rather than silently substituting values.",
         "Test workbook changes against known examples and arrange an independent review of representative calculations. A spreadsheet check does not replace the applicable standard or qualified survey review."
       ] },
-      { "heading": "Make review and handoff traceable", "body": [
+      { "heading": "Make Review and Handoff Traceable", "body": [
         "Compare totals back to line items, record who reviewed the result, and preserve the issued version with its inputs and supporting documents. Document corrections rather than silently overwriting a prior report.",
         "Space BQS provides software for survey firms to capture, review, and report survey information. See the calculation-method guide and illustrative report layout for the current website examples."
       ] }
@@ -469,14 +469,14 @@ export const RESOURCES: Resource[] = [
     "answer": "A bunker quantity survey report commonly identifies the vessel, port, time, survey scope, fuel grade, BDN reference, readings, calculation inputs, result, and relevant remarks. Required fields and formats depend on the survey firm's process, contract, and port procedure.",
     "body": [],
     "sections": [
-      { "heading": "Survey particulars and scope", "body": [
+      { "heading": "Survey Particulars and Scope", "body": [
         "A report should make clear which vessel and delivery it describes, when and where the survey took place, which tanks and fuel grades were included, and which documents were cross-referenced. Include only particulars collected and checked by the survey team."
       ] },
-      { "heading": "Measurements and calculation context", "body": [
+      { "heading": "Measurements and Calculation Context", "body": [
         "A report may present tank readings, measurement mode, units, temperature, free-water input where measured, reference data, correction factor, density, and calculated quantities. Identify the method and versions used where the workflow retains them.",
         "A result should be understandable from its inputs and stated assumptions. Record flags or exceptions rather than filling missing values with guesses."
       ] },
-      { "heading": "Report outputs and limits", "body": [
+      { "heading": "Report Outputs and Limits", "body": [
         "Space BQS supports PDF and Excel report workflows. The sample page on this site is an illustrative layout using fictional data, not a customer survey or issued certificate.",
         "A quantity report documents measurement information. It does not establish fuel quality, decide a commercial claim, or guarantee legal admissibility."
       ] }

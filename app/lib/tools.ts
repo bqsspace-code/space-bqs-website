@@ -17,7 +17,7 @@ export interface ToolConfig {
 export const TOOLS: ToolConfig[] = [
   {
     slug: "volume-to-mass",
-    title: "Volume to mass",
+    title: "Volume to Mass",
     description: "Deduct free water, apply a supplied VCF, and convert corrected volume to mass.",
     formula: "Net volume = observed − free water. Standard volume = net × supplied VCF. Mass = standard volume × density.",
     note: "Enter a VCF from your approved table or calculation source and density at the same reference condition as the corrected volume. This worksheet does not calculate a Table 54B factor, apply air-buoyancy corrections, or issue a certificate.",
@@ -56,7 +56,7 @@ export const TOOLS: ToolConfig[] = [
   },
   {
     slug: "bdn-discrepancy",
-    title: "BDN discrepancy",
+    title: "BDN Discrepancy",
     description: "Compare measured and declared mass, with a signed difference and percentage.",
     formula: "Difference = measured − declared. Percentage = difference ÷ declared × 100.",
     note: "A negative result means measured mass is below the BDN figure. Use the same mass basis and units for both inputs. This comparison does not decide contractual tolerance or liability.",
@@ -93,7 +93,7 @@ export const TOOLS: ToolConfig[] = [
   },
   {
     slug: "rob-balance",
-    title: "ROB balance",
+    title: "ROB Balance",
     description: "Calculate a fuel balance from opening ROB, receipts, transfers out, and closing ROB. Check scope, units, and period.",
     formula: "Calculated consumption = opening ROB + receipts − transfers out − closing ROB.",
     note: "Use one fuel grade, period, and mass basis. Include all movements. This is a balance worksheet; it does not independently verify readings or replace a survey record.",
@@ -132,7 +132,7 @@ export const TOOLS: ToolConfig[] = [
   },
   {
     slug: "unit-converter",
-    title: "Marine unit converter",
+    title: "Marine Unit Converter",
     description: "Convert supported marine volume or mass units in a browser worksheet. Review the formulas and limits before using the result.",
     formula: "Converted quantity = input × source-unit factor ÷ target-unit factor.",
     note: "US and imperial gallons are different units. Unit conversion does not correct temperature or convert volume to mass. For volume-to-mass calculations, use density and a supplied correction factor in the separate worksheet.",

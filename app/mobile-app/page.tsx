@@ -24,7 +24,7 @@ export default function Page() {
         href="/mobile-app"
         crumb="Mobile App"
         eyebrow="Field deck tool · iOS & Android"
-        title="Survey on deck, even offline."
+        title="Survey on Deck, Even Offline."
         description="Capture readings, calculate offline, and sync for office review when you reconnect. Built for quantity survey teams on deck and in engine rooms."
         primaryAction={{ href: "/request-demo", label: "Request a demo" }}
         secondaryAction={{ href: "/demo", label: "Watch the walkthrough" }}
@@ -45,23 +45,23 @@ export default function Page() {
         </div>
       </section>
 
-      <Chapter index="01" eyebrow="Get the app" title="Official Space BQS app listings." lede="Open the publisher listings for current availability and device requirements." tone="white">
+      <Chapter index="01" eyebrow="Get the app" title="Official Space BQS App Listings." lede="Open the publisher listings for current availability and device requirements." tone="white">
         <div className="flex flex-wrap gap-3">
           <a href="https://apps.apple.com/in/app/space-bqs/id6812992991" target="_blank" rel="noreferrer" className={`${storeBtn} bg-[#032aac] text-white hover:bg-[#1b4fd1]`}>App Store <ExternalLink aria-hidden="true" className="size-4" /></a>
-          <a href="https://play.google.com/store/apps/details?id=com.spaceai.bqs" target="_blank" rel="noreferrer" className={`${storeBtn} border border-[#b9d3e8] bg-white text-[#032aac] hover:bg-[#f7fbfd]`}>Google Play <ExternalLink aria-hidden="true" className="size-4" /></a>
+          <a href="https://play.google.com/store/apps/details?id=com.spaceai.bqs" target="_blank" rel="noreferrer" className={`${storeBtn} border border-[#b9d3e8] bg-white k-ac hover:bg-[#f7fbfd]`}>Google Play <ExternalLink aria-hidden="true" className="size-4" /></a>
         </div>
       </Chapter>
 
       <AppDemoVideoSection />
       <DeckInteractiveShowcase />
 
-      <Chapter index="02" eyebrow="Capture and review" title="Capture on mobile. Review on the web." tone="mist">
+      <Chapter index="02" eyebrow="Capture and review" title="Capture on Mobile. Review on the Web." tone="mist">
         <Ledger items={[
-          { title: "Surveyors submit the field record", body: "An authorised supervisor or administrator completes it. The web platform manages review and finalisation." },
-          { title: "Context, not corrections", body: "Trim and list are recorded as context, not calculated as corrections." },
-          { title: "Still on the roadmap", body: "Tank photos and digital signatures remain roadmap items." },
+          { title: "Surveyors Submit the Field Record", body: "An authorised supervisor or administrator completes it. The web platform manages review and finalisation." },
+          { title: "Context, Not Corrections", body: "Trim and list are recorded as context, not calculated as corrections." },
+          { title: "Still on the Roadmap", body: "Tank photos and digital signatures remain roadmap items." },
         ]} />
-        <div className="mt-8"><Notice label="Next">Continue in the <Link href="/platform" className="font-semibold text-[#032aac] underline decoration-[#9bcbd7] underline-offset-4">office web app</Link>, where supervisors review and finalise the record.</Notice></div>
+        <div className="mt-8"><Notice label="Next">Continue in the <Link href="/platform" className="font-semibold k-ac underline decoration-[#9bcbd7] underline-offset-4">office web app</Link>, where supervisors review and finalise the record.</Notice></div>
       </Chapter>
 
     </div>

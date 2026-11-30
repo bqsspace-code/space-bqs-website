@@ -11,6 +11,7 @@ import GoogleAnalytics from "./components/GoogleAnalytics";
 
 import { SITE_URL, SITE_NAME, CONTACT_EMAIL } from "./lib/site";
 import PageProgress from "./components/PageProgress";
+import RouteIdentity from "./components/RouteIdentity";
 
 const inter = Inter({
   subsets: ["latin"],
@@ -143,7 +144,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SmoothScroll>
           <GlassInteractions />
           <Header />
-          <main>{children}</main>
+          <main><RouteIdentity>{children}</RouteIdentity></main>
           <Footer />
           <PageProgress />
         </SmoothScroll>

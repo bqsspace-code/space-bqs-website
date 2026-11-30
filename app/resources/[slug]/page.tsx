@@ -49,7 +49,7 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
         description={r.description}
         visual={<HeroArt kind="doc" title="Guide" caption="Plain-language survey context." />}
       />
-      <Section eyebrow="Answer" title="In short">
+      <Section eyebrow="Answer" title="In Short">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }} />
         <AnswerBlock><p>{r.answer}</p></AnswerBlock>
         <div className="mt-6 space-y-8 text-slate-700">
@@ -67,17 +67,17 @@ export default async function Page({ params }: { params: Promise<{ slug: string 
           <aside className="mt-8 rounded-xl border border-[#d3e9f3] bg-white/70 p-5" aria-label="Sources">
             <h2 className="font-display text-base font-semibold text-[#031038]">Sources</h2>
             <ul className="mt-3 list-disc space-y-2 pl-5 text-sm">
-              {r.sources.map((source) => <li key={source.url}><a className="text-[#032aac] underline underline-offset-2" href={source.url} target="_blank" rel="noreferrer">{source.label}</a></li>)}
+              {r.sources.map((source) => <li key={source.url}><a className="k-ac underline underline-offset-2" href={source.url} target="_blank" rel="noreferrer">{source.label}</a></li>)}
             </ul>
           </aside>
         )}
         {r.related && r.related.length > 0 && (
           <nav className="mt-6 flex flex-wrap gap-x-5 gap-y-2 text-sm" aria-label="Related pages">
-            {r.related.map((item) => <Link key={item.href} className="font-semibold text-[#032aac] underline underline-offset-2" href={item.href}>{item.label}</Link>)}
+            {r.related.map((item) => <Link key={item.href} className="font-semibold k-ac underline underline-offset-2" href={item.href}>{item.label}</Link>)}
           </nav>
         )}
       </Section>
-      <Section eyebrow="FAQ" title="Common follow-ups">
+      <Section eyebrow="FAQ" title="Common Follow-Ups">
         <Faq items={r.faq} />
       </Section>
     </div>

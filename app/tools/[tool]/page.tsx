@@ -49,7 +49,7 @@ export default async function Page({ params }: { params: Promise<{ tool: string 
         visual={<HeroArt kind="gauge" title="Worksheet" caption="Inputs, formula, result." />}
       />
 
-      <Chapter id="worksheet" index="01" eyebrow="Interactive worksheet" title="Edit the inputs. Inspect the result." lede="Values update in your browser. The worksheet displays the formula and provides a CSV download when the inputs are valid.">
+      <Chapter id="worksheet" index="01" eyebrow="Interactive worksheet" title="Edit the Inputs. Inspect the Result." lede="Values update in your browser. The worksheet displays the formula and provides a CSV download when the inputs are valid.">
         <div className="glass-card rounded-[1.8rem] p-4 sm:p-7">
           {config.slug === "bdn-discrepancy" ? (
             <Suspense fallback={<ToolSkeleton />}><BdnExampleTool /></Suspense>
@@ -57,21 +57,21 @@ export default async function Page({ params }: { params: Promise<{ tool: string 
         </div>
       </Chapter>
 
-      <Chapter index="02" eyebrow="Methodology" title="Formula and calculation notes." tone="white" lede={`Method context: ${config.standards}`}>
+      <Chapter index="02" eyebrow="Methodology" title="Formula and Calculation Notes." tone="white" lede={`Method context: ${config.standards}`}>
         <div className="space-y-5">
           <Formula label="Mathematical expression" expr={config.formula} note={`Note: ${config.note}`} />
-          <Checklist title="Worksheet guidance" items={config.guidance} />
+          <Checklist title="Worksheet Guidance" items={config.guidance} />
         </div>
       </Chapter>
 
-      <Chapter index="03" eyebrow="Illustrative example" title="A worked calculation." tone="mist" lede="Hypothetical values to show the arithmetic. Not a verified survey or a settlement.">
+      <Chapter index="03" eyebrow="Illustrative example" title="A Worked Calculation." tone="mist" lede="Hypothetical values to show the arithmetic. Not a verified survey or a settlement.">
         <div className="space-y-5">
-          <Checklist title="Reference parameters" items={config.workedExample.inputs.map((input) => <span key={input} className="font-mono text-sm">{input}</span>)} />
-          <Formula label="Step-by-step arithmetic" expr={config.workedExample.calculation} note={<>Illustrative result: <strong className="font-mono text-[#032aac]">{config.workedExample.output}</strong></>} />
+          <Checklist title="Reference Parameters" items={config.workedExample.inputs.map((input) => <span key={input} className="font-mono text-sm">{input}</span>)} />
+          <Formula label="Step-by-step arithmetic" expr={config.workedExample.calculation} note={<>Illustrative result: <strong className="font-mono k-ac">{config.workedExample.output}</strong></>} />
         </div>
       </Chapter>
 
-      <Chapter index="04" eyebrow="FAQ" title="Questions about this worksheet." tone="white">
+      <Chapter index="04" eyebrow="FAQ" title="Questions About This Worksheet." tone="white">
         <FaqList items={config.faqs} />
       </Chapter>
 

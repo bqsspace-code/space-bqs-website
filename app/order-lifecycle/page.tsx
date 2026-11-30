@@ -73,12 +73,12 @@ export default function Page() {
         crumb="Order Lifecycle"
         parent={{ href: "/features", label: "Features" }}
         eyebrow="Workflow states"
-        title="Bunker survey record workflow."
+        title="Bunker Survey Record Workflow."
         description="Follow the product workflow from mobile survey capture to office review and report preparation."
         primaryAction={{ href: "/request-demo", label: "Request a demo" }}
       />
 
-      <Chapter index="01" eyebrow="Workflow states" title="Step-by-step survey workflow." lede="Product materials describe a mobile workflow from draft through submission and a web workflow for calculation, review and finalisation. Status labels depend on the release and organisation configuration.">
+      <Chapter index="01" eyebrow="Workflow states" title="Step-by-Step Survey Workflow." lede="Product materials describe a mobile workflow from draft through submission and a web workflow for calculation, review and finalisation. Status labels depend on the release and organisation configuration.">
         <Steps items={steps.map((s) => ({
           meta: `Web: ${s.webState} \u00b7 Mobile: ${s.mobileState}`,
           title: s.name,
@@ -91,11 +91,11 @@ export default function Page() {
         }))} />
       </Chapter>
 
-      <Chapter index="02" eyebrow="Report outputs" title="What the report workflow describes." tone="white">
+      <Chapter index="02" eyebrow="Report outputs" title="What the Report Workflow Describes." tone="white">
         <div className="space-y-5">
           <Tiles>
-            <Tile art="doc" tag="PDF" title="A4 BQS inspection certificate" href="/sample-report" cta="View sample PDF anatomy">Product materials describe a report for the survey firm's client, with vessel particulars, a BDN comparison note, tank-by-tank figures and review status. Fields vary by release.</Tile>
-            <Tile art="bars" tag="Excel" title="Four-sheet audit workbook" tone="dark" href="/features/calculation-audit" cta="Read the calculation notes">A multi-sheet workbook for review: survey summary, tank measurements, calculation steps and an event record. Confirm the current structure with the team.</Tile>
+            <Tile art="doc" tag="PDF" title="A4 BQS Inspection Certificate" href="/sample-report" cta="View sample PDF anatomy">Product materials describe a report for the survey firm's client, with vessel particulars, a BDN comparison note, tank-by-tank figures and review status. Fields vary by release.</Tile>
+            <Tile art="bars" tag="Excel" title="Four-Sheet Audit Workbook" tone="dark" href="/features/calculation-audit" cta="Read the calculation notes">A multi-sheet workbook for review: survey summary, tank measurements, calculation steps and an event record. Confirm the current structure with the team.</Tile>
           </Tiles>
           <Notice label="Reminder">Exact status labels and review requirements depend on the product release and organisation configuration.</Notice>
         </div>

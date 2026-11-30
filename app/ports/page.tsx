@@ -20,22 +20,22 @@ export default function PortsPage() {
         href="/ports"
         crumb="Ports"
         eyebrow="Bunker survey reference"
-        title="Bunker survey guides by port."
+        title="Bunker Survey Guides by Port."
         description="Port-specific reference guides covering local terminology, standards references, operating context and survey workflows. Confirm current requirements with the relevant port and survey stakeholders."
         primaryAction={{ href: "#port-guides", label: "Browse the guides" }}
         secondaryAction={{ href: "/markets", label: "Market guides" }}
-        visual={<HeroFacts title="The guides" rows={[
+        visual={<HeroFacts title="The Guides" rows={[
           { label: "Ports", value: String(ALL_PORTS.length) },
           { label: "Countries", value: String(countries.length) },
           { label: "Each covers", value: "Terms, context, standards" },
         ]} />}
       />
 
-      <Chapter id="port-guides" index="01" eyebrow="Port guides" title="Choose a port." lede="General reference for teams researching bunker quantity survey work. Guides describe context, not local regulatory approval.">
+      <Chapter id="port-guides" index="01" eyebrow="Port guides" title="Choose a Port." lede="General reference for teams researching bunker quantity survey work. Guides describe context, not local regulatory approval.">
         <div className="space-y-12">
           {countries.map(([country, ports]) => (
             <div key={country}>
-              <h3 className="mb-4 flex items-center gap-3 font-mono text-xs font-semibold uppercase tracking-[.2em] text-[#176a8e]"><span aria-hidden="true" className="h-px w-8 bg-[#19b5c9]" />{country}</h3>
+              <h3 className="mb-4 flex items-center gap-3 font-mono text-xs font-semibold uppercase tracking-[.2em] k-ac2"><span aria-hidden="true" className="h-px w-8 bg-[#19b5c9]" />{country}</h3>
               <Tiles cols={2}>
                 {ports.map((port) => (
                   <Tile key={port.slug} art="tank" tag={`${port.city}, ${port.country}`} title={port.name} href={`/ports/${port.slug}`} cta="View guide">
@@ -48,7 +48,7 @@ export default function PortsPage() {
         </div>
       </Chapter>
 
-      <Chapter index="02" eyebrow="Planning reference" title="What to verify before a survey." tone="white" lede="General planning guidance, not port-specific regulatory assertions.">
+      <Chapter index="02" eyebrow="Planning reference" title="What to Verify Before a Survey." tone="white" lede="General planning guidance, not port-specific regulatory assertions.">
         <div className="space-y-5">
           <Checklist items={[
             "The port authority's current instructions, and which measurement standards and editions apply",

@@ -26,11 +26,11 @@ export default function Page() {
         href="/sample-report"
         crumb="Sample Report"
         eyebrow="Illustrative preview · fictional data"
-        title="Open a report. Follow a figure to its inputs."
+        title="Open a Report. Follow a Figure to Its Inputs."
         description="This layout preview uses fictional example values. It is not a real survey, customer record or issued certificate. Ask the team for a current product output sample."
         primaryAction={{ href: "#report-preview", label: "Open the preview" }}
         secondaryAction={{ href: "/how-we-measure", label: "How we measure" }}
-        visual={<HeroFacts title="What you can inspect" rows={[
+        visual={<HeroFacts title="What You Can Inspect" rows={[
           { label: "PDF", value: "The certificate layout" },
           { label: "Excel", value: "Four supporting sheets" },
           { label: "Data", value: "Entirely fictional" },
@@ -41,7 +41,7 @@ export default function Page() {
         <LazyMount minHeight={720} margin="480px"><SampleReportClient /></LazyMount>
       </div>
 
-      <Chapter index="01" eyebrow="How to read it" title="Questions to put to any report." tone="white" lede="Use this one, then hold your own reports up against the same questions.">
+      <Chapter index="01" eyebrow="How to read it" title="Questions to Put to Any Report." tone="white" lede="Use this one, then hold your own reports up against the same questions.">
         <div className="space-y-5">
           <Checklist items={[
             "Can each total be traced to tank-level lines?",

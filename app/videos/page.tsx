@@ -20,20 +20,20 @@ export default function VideosPage() {
         href="/videos"
         crumb="Videos"
         eyebrow="Product walkthroughs"
-        title="Watch the product work."
+        title="Watch the Product Work."
         description="Product walkthroughs for two distinct Space offerings: bunker quantity surveys and warehouse management."
         primaryAction={{ href: "#space-bqs-video", label: "Space BQS" }}
         secondaryAction={{ href: "#space-wms-video", label: "Space WMS" }}
-        visual={<HeroFacts title="Two products, two videos" rows={[
+        visual={<HeroFacts title="Two Products, Two Videos" rows={[
           { label: "Space BQS", value: "Bunker quantity surveys" },
           { label: "Space WMS", value: "Warehouse management" },
         ]} />}
       />
 
-      <Chapter index="01" eyebrow="Choose a video" title="Two distinct offerings." lede="They are separate products. Pick the one that matches the work you do.">
+      <Chapter index="01" eyebrow="Choose a video" title="Two Distinct Offerings." lede="They are separate products. Pick the one that matches the work you do.">
         <Tiles>
-          <Tile art="phone" tone="accent" tag="Space BQS" title="Mobile survey walkthrough" href="#space-bqs-video" cta="Jump to the video">Capture readings on deck, calculate offline and review the record. For bunker delivery, ROB and debunkering surveys.</Tile>
-          <Tile art="stack" tone="dark" tag="Space WMS" title="Warehouse dashboard and features" href="#space-wms-video" cta="Jump to the video">A warehouse-management overview. Requirements and delivery are agreed for each project.</Tile>
+          <Tile art="phone" tone="accent" tag="Space BQS" title="Mobile Survey Walkthrough" href="#space-bqs-video" cta="Jump to the video">Capture readings on deck, calculate offline and review the record. For bunker delivery, ROB and debunkering surveys.</Tile>
+          <Tile art="stack" tone="dark" tag="Space WMS" title="Warehouse Dashboard and Features" href="#space-wms-video" cta="Jump to the video">A warehouse-management overview. Requirements and delivery are agreed for each project.</Tile>
         </Tiles>
       </Chapter>
 
@@ -44,11 +44,11 @@ export default function VideosPage() {
         <LazyMount minHeight={560}><WmsVideoSection pagePath="/videos" /></LazyMount>
       </div>
 
-      <Chapter index="02" eyebrow="After watching" title="Where to go next." tone="white">
+      <Chapter index="02" eyebrow="After watching" title="Where to Go Next." tone="white">
         <div className="space-y-5">
           <Tiles cols={3}>
-            <Tile art="phone" tag="BQS" title="The mobile app" href="/mobile-app" cta="Mobile app">Store listings and the offline workflow.</Tile>
-            <Tile art="doc" tag="BQS" title="A sample report" href="/sample-report" cta="Sample report">What the finished output looks like.</Tile>
+            <Tile art="phone" tag="BQS" title="The Mobile App" href="/mobile-app" cta="Mobile app">Store listings and the offline workflow.</Tile>
+            <Tile art="doc" tag="BQS" title="A Sample Report" href="/sample-report" cta="Sample report">What the finished output looks like.</Tile>
             <Tile art="stack" tag="WMS" title="Cargo WMS" href="/solutions/cargo-wms" cta="Cargo WMS">Scope and delivery for the warehouse offering.</Tile>
           </Tiles>
           <Notice label="Note">Videos show product context. Confirm the exact screens and fields for your release in a walkthrough.</Notice>

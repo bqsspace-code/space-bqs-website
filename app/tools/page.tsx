@@ -18,11 +18,11 @@ export default function Page() {
         crumb="Tools"
         parent={{ href: "/resources", label: "Resources" }}
         eyebrow="Browser worksheets / no account required"
-        title="Check the numbers. See the working."
+        title="Check the Numbers. See the Working."
         description="Focused, local worksheets for quantity arithmetic and unit conversion. Adjust the inputs, inspect each formula, and download a CSV copy when the entries are valid."
         primaryAction={{ href: "#worksheets", label: "Choose a worksheet" }}
         secondaryAction={{ href: "/how-we-measure", label: "Read the method notes" }}
-        visual={<HeroFacts title="How the worksheets behave" rows={[
+        visual={<HeroFacts title="How the Worksheets Behave" rows={[
           { label: "Runs", value: "In your browser" },
           { label: "Shows", value: "Every formula" },
           { label: "Exports", value: "CSV copy" },
@@ -30,7 +30,7 @@ export default function Page() {
         ]} />}
       />
 
-      <Chapter id="worksheets" index="01" eyebrow="Choose a calculation" title={`${TOOLS.length} small tools. One clear scope.`} lede="Each worksheet does one job and shows its arithmetic. Pick the one that matches the question in front of you.">
+      <Chapter id="worksheets" index="01" eyebrow="Choose a calculation" title={`${TOOLS.length} Small Tools. One Clear Scope.`} lede="Each worksheet does one job and shows its arithmetic. Pick the one that matches the question in front of you.">
         <Tiles>
           {TOOLS.map((tool, i) => (
             <Tile key={tool.slug} art={ART[i % ART.length]} tag={`Worksheet ${String(i + 1).padStart(2, "0")}`} title={tool.title} href={`/tools/${tool.slug}`} cta="Open worksheet" tone={i % 4 === 0 ? "accent" : i % 4 === 3 ? "dark" : "light"}>
@@ -41,14 +41,14 @@ export default function Page() {
         </Tiles>
       </Chapter>
 
-      <Chapter index="02" eyebrow="Scope" title="What a worksheet is, and is not." tone="white">
+      <Chapter index="02" eyebrow="Scope" title="What a Worksheet Is, and Is Not." tone="white">
         <div className="space-y-5">
           <Checklist items={[
             "Arithmetic helpers, separate from the production survey application",
             "Run in your browser and create no survey records",
             "Show the formula so you can check it independently",
           ]} />
-          <Notice>They do not issue reports or determine contractual outcomes. For how the production calculation is described, read <a className="font-semibold text-[#032aac] underline underline-offset-4" href="/how-we-measure">how we measure</a>.</Notice>
+          <Notice>They do not issue reports or determine contractual outcomes. For how the production calculation is described, read <a className="font-semibold k-ac underline underline-offset-4" href="/how-we-measure">how we measure</a>.</Notice>
         </div>
       </Chapter>
 

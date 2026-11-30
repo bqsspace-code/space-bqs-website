@@ -17,18 +17,18 @@ export default function Page() {
         crumb="Deployment"
         parent={{ href: "/services", label: "Services" }}
         eyebrow="Deployment requirements"
-        title="Discuss the environment your team needs."
+        title="Discuss the Environment Your Team Needs."
         description="Use this guide to identify hosting and infrastructure requirements. Confirm deployment availability and scope with the product team before planning a rollout."
         primaryAction={{ href: "#deployment-requirements", label: "Review key requirements" }}
         secondaryAction={{ href: "/request-demo", label: "Discuss your environment" }}
         visual={<HeroImage src="/assets/videos/oil-tanker-cruising-poster.webp" alt="Commercial vessel cruising at sea" caption="Start with your team's operating and infrastructure constraints." />}
       />
 
-      <Chapter id="deployment-requirements" index="01" eyebrow="Plan the environment" title="Requirements to confirm." lede="Select a deployment model to see the questions to discuss. The selector does not indicate that every model is currently available.">
+      <Chapter id="deployment-requirements" index="01" eyebrow="Plan the environment" title="Requirements to Confirm." lede="Select a deployment model to see the questions to discuss. The selector does not indicate that every model is currently available.">
         <LazyMount minHeight={420}><DeploymentOptions /></LazyMount>
       </Chapter>
 
-      <Chapter index="02" eyebrow="Responsibilities" title="Agree who does what before go-live." tone="white">
+      <Chapter index="02" eyebrow="Responsibilities" title="Agree Who Does What Before Go-Live." tone="white">
         <Tiles cols={3}>
           <Tile art="sync" tag="Access" title="Connectivity">Review how mobile devices, web users, identity systems and integrations reach the application.</Tile>
           <Tile art="shield" tag="Resilience" title="Recovery">Set backup retention, restore procedures, recovery targets and responsibility for testing them.</Tile>
@@ -36,7 +36,7 @@ export default function Page() {
         </Tiles>
       </Chapter>
 
-      <Chapter index="03" eyebrow="Prepare" title="Start with your constraints." tone="mist">
+      <Chapter index="03" eyebrow="Prepare" title="Start With Your Constraints." tone="mist">
         <Notice label="Bring with you">Your preferred environment, hosting region, identity requirements, security policies, integration list and expected user volume. Each deployment is quoted and technically scoped; providers, service levels and supported dependencies are confirmed for your project.</Notice>
       </Chapter>
 

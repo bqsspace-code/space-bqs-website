@@ -53,7 +53,7 @@ export default function SocialMediaPlatformsClient() {
         href="/social-media-platforms"
         crumb="Social Media Platforms"
         eyebrow={`Space BQS profiles · ${categoryCounts.all} listings`}
-        title="Find Space BQS everywhere."
+        title="Find Space BQS Everywhere."
         description="A directory of Space BQS profiles listed by the team across the web. Follow engineering notes, calculation research and product updates."
       />
 

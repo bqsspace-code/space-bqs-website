@@ -26,11 +26,11 @@ export default function GlossaryPage() {
         href="/glossary"
         crumb="Glossary"
         eyebrow="Maritime technical terminology"
-        title="The bunker survey glossary."
+        title="The Bunker Survey Glossary."
         description="Clear explanations of physical tank gauging methods, ASTM D1250 calculation tables, volume correction factors, custody transfer disputes and MARPOL sampling standards."
         primaryAction={{ href: `#${idOf(CATEGORIES[0].name)}`, label: "Browse terms" }}
         secondaryAction={{ href: "/tools", label: "Open the worksheets" }}
-        visual={<HeroFacts title="The glossary" rows={[
+        visual={<HeroFacts title="The Glossary" rows={[
           { label: "Terms", value: String(ALL_GLOSSARY_TERMS.length) },
           { label: "Categories", value: String(CATEGORIES.length) },
           { label: "Each links to", value: "Related terms and FAQs" },

@@ -2,6 +2,7 @@
 @import "tailwindcss";
 @import "./marine-design.css";
 @import "./editorial-glass.css";
+@import "./page-identity.css";
 @import "../components/ui/workflow-scroll-sections.css";
 @import "../components/ui/team-split-cards.css";
 @import "./components/rollout-showcase.css";

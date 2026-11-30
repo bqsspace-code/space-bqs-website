@@ -86,14 +86,14 @@ export default async function GlossaryTermPage({
         visual={<HeroArt kind="doc" title="Glossary" caption="Definition, formula, related terms." />}
       />
 
-      <Chapter index="01" eyebrow="Definition" title={`What ${t.term} means.`}>
+      <Chapter index="01" eyebrow="Definition" title={`What ${t.term} Means.`}>
         <div className="space-y-5">
           <Notice label="Definition">{t.shortDefinition}</Notice>
           {t.formula && <Formula label="Standard mathematical formula" expr={t.formula} />}
         </div>
       </Chapter>
 
-      <Chapter index="02" eyebrow="In practice" title="Operational meaning and industry practice." tone="white">
+      <Chapter index="02" eyebrow="In practice" title="Operational Meaning and Industry Practice." tone="white">
         <div className="space-y-6">
           <p className="max-w-2xl text-[17px] leading-8 text-[#31485f]">{t.fullExplanation}</p>
           <Notice label="Standards reference">This measurement principle relates to <span className="font-mono font-medium">{t.standardsReference}</span>. Space BQS product materials refer to these parameters; confirm the implementation and edition for the release your team uses, and check the standard itself for the applicable edition.</Notice>
@@ -101,13 +101,13 @@ export default async function GlossaryTermPage({
       </Chapter>
 
       {t.faqs && t.faqs.length > 0 && (
-        <Chapter index="03" eyebrow="FAQ" title={`Questions about ${t.term}.`} tone="mist">
+        <Chapter index="03" eyebrow="FAQ" title={`Questions About ${t.term}.`} tone="mist">
           <FaqList items={t.faqs} />
         </Chapter>
       )}
 
       {relatedTerms.length > 0 && (
-        <Chapter index={t.faqs && t.faqs.length > 0 ? "04" : "03"} eyebrow="Related" title="Related marine and calculation terms." tone="white">
+        <Chapter index={t.faqs && t.faqs.length > 0 ? "04" : "03"} eyebrow="Related" title="Related Marine and Calculation Terms." tone="white">
           <Tiles>
             {relatedTerms.map((rt) => (
               <Tile key={rt.slug} art="doc" tag={rt.category} title={rt.term} href={`/glossary/${rt.slug}`} cta="Read definition">{rt.shortDefinition}</Tile>

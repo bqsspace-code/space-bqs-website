@@ -45,15 +45,15 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ c
       </div>
     </div>
 
-    <Chapter index="01" eyebrow="What happens next" title="From your message to a walkthrough." tone="white" lede="No hard sell. The aim is to find out whether Space BQS fits your work.">
+    <Chapter index="01" eyebrow="What happens next" title="From Your Message to a Walkthrough." tone="white" lede="No hard sell. The aim is to find out whether Space BQS fits your work.">
       <Steps items={[
-        { meta: "You", title: "Send the form", body: "Name, work email, company, country, organisation type and team size. Phone number and project details are optional." },
-        { meta: "The team", title: "We reply directly", body: "A person reads it and replies to confirm what you want to see and who should be there." },
-        { meta: "Together", title: "A walkthrough on your workflow", body: "Mobile capture, web review and the report, shaped around your survey types. Pilot availability and scope are confirmed with the team." },
+        { meta: "You", title: "Send the Form", body: "Name, work email, company, country, organisation type and team size. Phone number and project details are optional." },
+        { meta: "The team", title: "We Reply Directly", body: "A person reads it and replies to confirm what you want to see and who should be there." },
+        { meta: "Together", title: "A Walkthrough on Your Workflow", body: "Mobile capture, web review and the report, shaped around your survey types. Pilot availability and scope are confirmed with the team." },
       ]} />
     </Chapter>
 
-    <Chapter index="02" eyebrow="Helpful to include" title="What to mention." tone="mist" lede="You do not need a finalised plan, only enough to talk about fit.">
+    <Chapter index="02" eyebrow="Helpful to include" title="What to Mention." tone="mist" lede="You do not need a finalised plan, only enough to talk about fit.">
       <div className="space-y-5">
         <Checklist items={[
           "Your organisation type and roughly how many field surveyors you have",
@@ -61,13 +61,13 @@ export default async function Page({ searchParams }: { searchParams: Promise<{ c
           "Any vessel data, migration, integration or hosting requirements",
         ]} />
         <Tiles>
-          <Tile art="doc" tag="Before you ask" title="How to evaluate" href="/evaluate" cta="Evaluation guide">A short path from first look to a decision.</Tile>
+          <Tile art="doc" tag="Before you ask" title="How to Evaluate" href="/evaluate" cta="Evaluation guide">A short path from first look to a decision.</Tile>
           <Tile art="sync" tag="Common questions" title="FAQ" href="/faq" cta="Read the FAQ">Scope, calculation, mobile, reports and licensing.</Tile>
         </Tiles>
       </div>
     </Chapter>
 
-    <Chapter index="03" eyebrow="Questions" title="Before you submit." tone="white">
+    <Chapter index="03" eyebrow="Questions" title="Before You Submit." tone="white">
       <FaqList schema={false} items={[
         { q: "Do I need to be a survey firm?", a: "Space BQS is designed for survey firms and inspection teams. If you are in another role, say so and we will tell you plainly whether it fits." },
         { q: "Is there a price list?", a: "No fixed prices are published. Licensing is scoped around your team and workflows.", more: { href: "/pricing", label: "Pricing" } },

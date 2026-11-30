@@ -16,14 +16,14 @@ export default function Page() {
   return (
     <div>
       <PageHero href="/changelog" crumb="Changelog" eyebrow="What shipped" title="Changelog." description="Only live, customer-visible changes. Newest first."
-        visual={<HeroArt kind="flow" title="Release history" caption="Only live, customer-visible changes." />}
+        visual={<HeroArt kind="flow" title="Release History" caption="Only live, customer-visible changes." />}
       />
-      <Chapter index="01" eyebrow="History" title="Website releases.">
+      <Chapter index="01" eyebrow="History" title="Website Releases.">
         <ol className="border-t border-[#c9dce8]">
           {ENTRIES.map((e) => (
             <li key={e.version} className="grid gap-3 border-b border-[#c9dce8] py-8 sm:grid-cols-[9rem_minmax(0,1fr)] sm:gap-8">
               <div>
-                <p className="font-display text-3xl font-semibold tracking-tight text-[#032aac]">v{e.version}</p>
+                <p className="font-display text-3xl font-semibold tracking-tight k-ac">v{e.version}</p>
                 <time className="mt-1 block font-mono text-[11px] uppercase tracking-[.16em] text-[#52657c]" dateTime={e.date}>{e.date}</time>
               </div>
               <p className="max-w-2xl text-[15px] leading-7 text-[#31485f]">{e.text}</p>
