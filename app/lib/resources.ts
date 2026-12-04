@@ -13,6 +13,78 @@ export type Resource = {
 
 export const RESOURCES: Resource[] = [
   {
+    slug: "bunker-quantity-survey-reviewable-record",
+    title: "Bunker Quantity Survey: From Tank Readings to a Reviewable Survey Record",
+    description:
+      "A practical overview of bunker quantity survey workflows, from tank-reading capture and fuel calculations to reviewable survey records, ROB, and debunkering.",
+    updated: "2026-12-04",
+    answer:
+      "A bunker quantity survey workflow connects recorded tank readings, relevant fuel calculations, and survey documentation that a team can review. The exact procedures depend on the operation and the survey team's applicable requirements.",
+    body: [],
+    sections: [
+      {
+        heading: "Start with the Readings",
+        body: [
+          "Tank readings are the starting point for the survey workflow. Capturing them clearly gives the surveyor and reviewer a record of the information used in the subsequent work.",
+          "AIBQS supports offline capture of tank readings. This does not mean every function is available offline or describe synchronization behavior. Teams should confirm the exact device and operating workflow that fits their procedures before using software in the field.",
+        ],
+      },
+      {
+        heading: "Keep Calculations Tied to Their Inputs",
+        body: [
+          "Fuel calculations are a core part of bunker quantity surveying. A reviewable process should help the team understand which recorded information was used and where a result came from. The exact calculation method and applicable procedures depend on the survey context and must be confirmed by the responsible survey professional.",
+          "AIBQS supports fuel calculations for bunker quantity surveying. This guide makes no claim about calculation accuracy, standards, or particular formulas. Verify those details against the product configuration and the survey team's approved procedures.",
+        ],
+      },
+      {
+        heading: "Treat ROB and Debunkering as Distinct Work",
+        body: [
+          "Remaining-on-board (ROB) surveys and debunkering workflows are part of the wider bunker-survey work addressed by AIBQS. They deserve deliberate handling in a team's process rather than being treated as an afterthought to a delivery survey.",
+          "Operational steps, evidence to capture, and report requirements can vary. Teams should use their applicable procedures and review any product workflow with a subject-matter expert; this article is not a substitute for survey instructions or operational guidance.",
+        ],
+      },
+      {
+        heading: "Make the Record Easier to Review",
+        body: [
+          "A survey record is useful when the people responsible for checking it can follow the work. Digital survey certification is one capability AIBQS supports. Certificate format, approval steps, signature method, and legal status depend on product setup and applicable requirements; no statutory acceptance or legal validity is implied here.",
+        ],
+      },
+      {
+        heading: "A Practical Review Checklist",
+        body: [
+          "Before a survey record is finalized, a team can ask: Are the tank readings captured and associated with the relevant survey? Can the responsible reviewer understand the relationship between the recorded inputs and the fuel calculation? Have ROB or debunkering requirements been handled where they apply? Is the resulting documentation ready for the team's review and recordkeeping process?",
+          "This is a discussion checklist, not a regulatory or technical standard. Adapt it to the procedures and requirements that apply to the particular operation.",
+        ],
+      },
+      {
+        heading: "Where AIBQS Fits",
+        body: [
+          "AIBQS is digital bunker quantity survey software covering offline tank-reading capture, bunker fuel calculations, ROB survey workflows, debunkering workflows, and digital survey certification. For Singapore, AIBQS is positioned to complement mandatory mass flow metering—not replace it—supporting survey, ROB, reporting, and record-management workflows. Consult current authoritative guidance and qualified reviewers for regulatory requirements.",
+          "To see whether the workflow fits your team's needs, request a sample digital survey report or a 15-minute demo.",
+        ],
+      },
+    ],
+    related: [
+      { label: "View the sample survey report", href: "/sample-report" },
+      { label: "Explore bunker delivery survey workflows", href: "/services/bunker-delivery-survey" },
+      { label: "Request a product demo", href: "/request-demo" },
+    ],
+    faq: [
+      {
+        q: "Does offline tank-reading capture mean every AIBQS feature works offline?",
+        a: "No. The approved product statement is limited to offline capture of tank readings. Confirm the specific device and workflow with the product team.",
+      },
+      {
+        q: "Does AIBQS replace mass flow metering in Singapore?",
+        a: "No. AIBQS is positioned to complement mass flow metering, not replace it. Refer to current authoritative guidance for applicable requirements.",
+      },
+      {
+        q: "Does a digital survey certificate have statutory acceptance?",
+        a: "This guide makes no claim about statutory acceptance or legal validity. These depend on the applicable requirements and product setup.",
+      },
+    ],
+  },
+  {
     "slug": "what-is-bunker-quantity-survey",
     "title": "What Is a Bunker Quantity Survey?",
     "description": "Simple explanation for survey teams: what happens on board and what your clients receive.",
