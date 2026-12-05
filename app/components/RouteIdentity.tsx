@@ -12,7 +12,7 @@ export default function RouteIdentity({ children }: { children: ReactNode }) {
   const identity = identityFor(usePathname());
   if (!identity) return <>{children}</>;
   return (
-    <div data-palette={identity.palette} data-rhythm={identity.rhythm} data-motif={identity.motif} data-shape={identity.shape} className="page-identity">
+    <div data-palette="ocean" data-rhythm={identity.rhythm} data-motif="none" data-shape="soft" className="page-identity">
       {children}
     </div>
   );

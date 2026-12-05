@@ -5,11 +5,11 @@
 
 :root,
 .page-identity[data-palette="ocean"] {
-  --ac: #032aac; --ac2: #176a8e; --hi: #7de1e5; --line: #19b5c9;
-  --btn: #b9f1e8; --btn-ink: #062141;
-  --dark: #031038; --dk1: #10264d; --dk2: #07142f;
-  --g1: #0738b9; --g2: #032aac; --g3: #062066;
-  --tint: #eaf4f9; --paper: #f7fbfd; --rule: #c9dce8; --wave-accent: #7fbecb;
+  --ac: #032aac; --ac2: #1b4fd1; --hi: #a5d3e8; --line: #19b5c9;
+  --btn: #ffffff; --btn-ink: #031038;
+  --dark: #031038; --dk1: #0a1f5c; --dk2: #031038;
+  --g1: #1b4fd1; --g2: #032aac; --g3: #031038;
+  --tint: #e4eff9; --paper: #f7fbfd; --rule: #d3e9f3; --wave-accent: #a5d3e8;
   --orb-a: rgb(127 196 242 / .55); --orb-b: rgb(95 211 216 / .4);
   --glow-a: rgb(25 181 201 / .18); --glow-b: rgb(27 79 209 / .25);
 }
