@@ -19,9 +19,21 @@ export async function generateMetadata({
   const t = getGlossaryTerm(term);
   if (!t) return {};
 
+  // Keep the rendered title (page title + " | Space BQS" template) and
+  // description within SERP limits for long terms/definitions.
+  const fullTitle = `${t.term} — Marine BQS Definition`;
+  const title = `${fullTitle} | Space BQS`.length > 70 ? t.term : fullTitle;
+  const suffix = ` Standards reference: ${t.standardsReference}.`;
+  const base = `${t.shortDefinition}${suffix}`;
+  let description = base;
+  if (base.length > 160) {
+    const truncated = t.shortDefinition.slice(0, 157);
+    description = `${truncated.slice(0, truncated.lastIndexOf(" ")).trimEnd()}…`;
+  }
+
   return routeMetadata(`/glossary/${t.slug}`, {
-    title: `${t.term} — Marine BQS Definition`,
-    description: `${t.shortDefinition} Standards reference: ${t.standardsReference}.`,
+    title,
+    description,
     openGraph: { type: "article" },
   });
 }

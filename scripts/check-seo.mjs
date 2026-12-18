@@ -81,7 +81,7 @@ try {
   const sitemap = await sitemapResponse.text();
   if (!robotsResponse.ok) fail.push(`robots.txt returned ${robotsResponse.status}`);
   if (!sitemapResponse.ok) fail.push(`sitemap.xml returned ${sitemapResponse.status}`);
-  if (!robots.includes("Sitemap: https://aibqs.com/sitemap.xml")) fail.push("robots.txt sitemap URL is not https://aibqs.com/sitemap.xml");
+  if (!robots.includes("Sitemap: https://www.aibqs.com/sitemap.xml")) fail.push("robots.txt sitemap URL is not https://www.aibqs.com/sitemap.xml");
   if (/spacebqs\.example|www\.spacebqs\.example/i.test(sitemap)) fail.push("sitemap contains a placeholder or noncanonical host");
   if (!robots.includes("Disallow: /api/")) fail.push("robots.txt does not disallow crawling the API path");
 
@@ -102,7 +102,7 @@ try {
     const description = decodeHtml(metaContent(html, "description") ?? "").trim();
     const canonical = canonicalHref(html);
     const canonicalUrl = canonical ? new URL(canonical, baseUrl).toString() : null;
-    const expectedCanonical = `https://aibqs.com${pathName === "/" ? "/" : pathName}`;
+    const expectedCanonical = `https://www.aibqs.com${pathName === "/" ? "/" : pathName}`;
     const h1Count = (html.match(/<h1\b/gi) ?? []).length;
 
     if (!title) fail.push(`${pathName} has no title`);

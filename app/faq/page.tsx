@@ -4,9 +4,9 @@ import { routeMetadata } from "../lib/seo-metadata";
 import { PageHero, Chapter, HeroArt } from "../components/Editorial";
 
 export const metadata: Metadata = routeMetadata("/faq", {
-  title: "Space BQS FAQ: Scope, Calculation, Mobile, Reports, Licensing",
+  title: "Space BQS FAQ: Scope, Mobile, Reports, Licensing",
   description:
-    "Straight answers about Space BQS bunker quantity survey software: what it does and does not do, how it calculates, how the mobile app works, reports, deployment and licensing.",
+    "Straight answers about Space BQS bunker quantity survey software: how it calculates, how the mobile app works, reports, deployment and licensing.",
 });
 
 const link = "font-semibold k-ac underline decoration-[#9bcbd7] underline-offset-4";

@@ -3,7 +3,7 @@ import AppDemoVideoSection from "../components/AppDemoVideoSection";
 import { PageHero, HeroFacts, Chapter, Tiles, Tile, Notice } from "../components/Editorial";
 import { LazyMount } from "../components/Motion";
 import VideoSchema from "../components/VideoSchema";
-import WmsVideoSection from "../components/WmsVideoSection";
+import WmsVideoSection, { WmsVideoSchema } from "../components/WmsVideoSection";
 import { routeMetadata } from "../lib/seo-metadata";
 
 export const metadata: Metadata = routeMetadata("/videos", {
@@ -16,6 +16,8 @@ export default function VideosPage() {
   return (
     <div>
       <VideoSchema />
+      {/* Rendered outside LazyMount so the schema is present in server HTML. */}
+      <WmsVideoSchema pagePath="/videos" />
       <PageHero
         href="/videos"
         crumb="Videos"
@@ -41,7 +43,7 @@ export default function VideosPage() {
         <LazyMount minHeight={560}><AppDemoVideoSection /></LazyMount>
       </div>
       <div className="scroll-mt-24">
-        <LazyMount minHeight={560}><WmsVideoSection pagePath="/videos" /></LazyMount>
+        <LazyMount minHeight={560}><WmsVideoSection pagePath="/videos" withSchema={false} /></LazyMount>
       </div>
 
       <Chapter index="02" eyebrow="After watching" title="Where to Go Next." tone="white">

@@ -20,7 +20,7 @@ export async function generateMetadata({
 
   return routeMetadata(`/ports/${p.slug}`, {
     title: `${p.name} Bunker Survey Guide`,
-    description: `General location guide for bunker quantity survey teams researching ${p.name}, ${p.country}. Verify current local requirements with the relevant authorities.`,
+    description: `Location guide for bunker survey teams researching ${p.name}, ${p.country}. Verify current local requirements with authorities.`,
   });
 }
 

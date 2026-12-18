@@ -3,7 +3,28 @@ import VideoSchema from "./VideoSchema";
 const VIDEO_ID = "Ujdoubsh9ws";
 const VIDEO_TITLE = "Space WMS – Smart Warehouse Management System | Dashboard & Features Overview";
 
-export default function WmsVideoSection({ pagePath = "/solutions/cargo-wms" }: { pagePath?: string }) {
+export function WmsVideoSchema({ pagePath = "/solutions/cargo-wms" }: { pagePath?: string }) {
+  return (
+    <VideoSchema
+      pagePath={pagePath}
+      id="space-wms-overview"
+      name={VIDEO_TITLE}
+      description="A video overview of Space WMS, a warehouse management system, featuring its dashboard and product features."
+      thumbnailUrl={`https://i.ytimg.com/vi/${VIDEO_ID}/hqdefault.jpg`}
+      contentUrl=""
+      embedUrl={`https://www.youtube-nocookie.com/embed/${VIDEO_ID}`}
+      duration="PT3M9S"
+    />
+  );
+}
+
+export default function WmsVideoSection({
+  pagePath = "/solutions/cargo-wms",
+  withSchema = true,
+}: {
+  pagePath?: string;
+  withSchema?: boolean;
+}) {
   const embedUrl = `https://www.youtube-nocookie.com/embed/${VIDEO_ID}`;
 
   return (
@@ -12,15 +33,7 @@ export default function WmsVideoSection({ pagePath = "/solutions/cargo-wms" }: {
       aria-labelledby="space-wms-video-title"
       className="bg-gradient-to-br from-[#f7fbfd] via-[#edf7fc] to-[#e2edff] px-6 py-16 sm:py-20 lg:py-24"
     >
-      <VideoSchema
-        pagePath={pagePath}
-        id="space-wms-overview"
-        name={VIDEO_TITLE}
-        description="A video overview of Space WMS, a warehouse management system, featuring its dashboard and product features."
-        thumbnailUrl={`https://i.ytimg.com/vi/${VIDEO_ID}/hqdefault.jpg`}
-        embedUrl={embedUrl}
-        duration="PT3M9S"
-      />
+      {withSchema && <WmsVideoSchema pagePath={pagePath} />}
       <div className="mx-auto max-w-6xl">
         <div className="mx-auto mb-8 max-w-3xl text-center">
           <p className="font-mono text-[10px] font-semibold uppercase tracking-[.18em] text-[#032aac]">Space WMS · Video overview</p>

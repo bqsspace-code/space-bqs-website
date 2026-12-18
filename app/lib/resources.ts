@@ -315,7 +315,7 @@ export const RESOURCES: Resource[] = [
   },
   {
     "slug": "cappuccino-effect-bunker-survey",
-    "title": "Cappuccino Effect in Bunker Surveys: Detection & Protest Guide",
+    "title": "Cappuccino Effect: Detection & Protest Guide",
     "description": "How micro-aeration expands bunker volume, visual detection signs on deck, and issuing an unyielding Letter of Protest.",
     "updated": "2026-11-20",
     "answer": "The cappuccino effect occurs when compressed air is entrained into heavy fuel oil during pumping, causing micro-bubbles that temporarily inflate measured tank volume. When the froth settles over 24-48 hours, volume collapses, creating massive delivery deficits. Space BQS enforces density stabilization logging and auto-populates Letters of Protest (LOP).",
@@ -343,7 +343,7 @@ export const RESOURCES: Resource[] = [
   },
   {
     "slug": "singapore-ss600-bunker-surveying-standard",
-    "title": "Singapore SS 600 & SS 648: Digital Standards for Bunkering",
+    "title": "Singapore SS 600 & SS 648: Bunkering Standards",
     "description": "Deep dive into MPA Singapore's SS 600 bunker survey standard and mandatory SS 648 Mass Flow Meter (MFM) procedures.",
     "updated": "2026-11-20",
     "answer": "Singapore SS 600 governs the code of practice for marine bunker surveying, establishing standardized tank sounding, sampling, and custody handoff rules. SS 648 mandates Coriolis Mass Flow Metering (MFM) across all MPA-licensed bunker tankers, requiring strict meter seal verification, profile logging, and zero-drift custody accounting.",
@@ -371,7 +371,7 @@ export const RESOURCES: Resource[] = [
   },
   {
     "slug": "mass-flow-meters-vs-tank-sounding",
-    "title": "Mass Flow Meters vs Tank Sounding: Reconciling Discrepancies",
+    "title": "Mass Flow Meters vs Tank Sounding",
     "description": "Why Coriolis mass flow meters and manual dip soundings disagree, and how to prove custody quantities without disputes.",
     "updated": "2026-11-20",
     "answer": "Mass flow meters measure fluid mass directly through inertial Coriolis forces, whereas tank soundings measure liquid height and calculate mass via strapping tables, temperature corrections (VCF), and density in air. Common discrepancies arise from vessel trim errors, piping line packing, bottom sludge, or entrained air.",
