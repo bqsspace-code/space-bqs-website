@@ -33,9 +33,9 @@ const jetbrainsMono = JetBrains_Mono({
 });
 
 const searchVerification: NonNullable<Metadata["verification"]> = {
-  ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
-    ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
-    : {}),
+  google:
+    process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ??
+    "6lmX1jcGf_EsW9QuFWojYpiByEDnv0W2CtdxVofC95M",
   ...(process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
     ? { other: { "msvalidate.01": process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION } }
     : {}),
